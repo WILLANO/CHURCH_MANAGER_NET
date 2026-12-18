@@ -1,0 +1,510 @@
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class EmpHousingDialog
+    Inherits System.Windows.Forms.Form
+
+    'Form overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        If disposing AndAlso components IsNot Nothing Then
+            components.Dispose()
+        End If
+        MyBase.Dispose(disposing)
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
+        Dim EmployerOwnLabel As System.Windows.Forms.Label
+        Dim PayeeIDLabel As System.Windows.Forms.Label
+        Dim EmployeeIDLabel As System.Windows.Forms.Label
+        Dim RentEmployeeLabel As System.Windows.Forms.Label
+        Dim MarketValueLabel As System.Windows.Forms.Label
+        Dim EmpHouseIDLabel As System.Windows.Forms.Label
+        Dim LastUpdatedLabel As System.Windows.Forms.Label
+        Dim HousingNoLabel As System.Windows.Forms.Label
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(EmpHousingDialog))
+        Me.EmpHousingBindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.MyDataSet = New ChurchManagement.MainDataSet()
+        Me.EmpPayeeBindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.EmpPayeeTableAdapter = New ChurchManagement.MainDataSetTableAdapters.EmpPayeeTableAdapter()
+        Me.EmpHousingTableAdapter = New ChurchManagement.MainDataSetTableAdapters.EmpHousingTableAdapter()
+        Me.EmployeeBindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.EmployeeTableAdapter = New ChurchManagement.MainDataSetTableAdapters.EmployeeTableAdapter()
+        Me.EmployerOwnCheckBox = New System.Windows.Forms.CheckBox()
+        Me.AddPayeeButton = New System.Windows.Forms.Button()
+        Me.PayeeIDComboBox = New System.Windows.Forms.ComboBox()
+        Me.EmployeeIDComboBox = New System.Windows.Forms.ComboBox()
+        Me.RentEmployeeTextBox = New System.Windows.Forms.TextBox()
+        Me.MarketValueTextBox = New System.Windows.Forms.TextBox()
+        Me.CloneCheckBox = New System.Windows.Forms.CheckBox()
+        Me.EmpHouseIDTextBox = New System.Windows.Forms.TextBox()
+        Me.CancelBtn = New System.Windows.Forms.Button()
+        Me.SaveButton = New System.Windows.Forms.Button()
+        Me.LastUpdatedDateTimePicker = New System.Windows.Forms.DateTimePicker()
+        Me.SplitContainer2 = New System.Windows.Forms.SplitContainer()
+        Me.HousingNoTextBox = New System.Windows.Forms.TextBox()
+        Me.TableAdapterManager = New ChurchManagement.MainDataSetTableAdapters.TableAdapterManager()
+        EmployerOwnLabel = New System.Windows.Forms.Label()
+        PayeeIDLabel = New System.Windows.Forms.Label()
+        EmployeeIDLabel = New System.Windows.Forms.Label()
+        RentEmployeeLabel = New System.Windows.Forms.Label()
+        MarketValueLabel = New System.Windows.Forms.Label()
+        EmpHouseIDLabel = New System.Windows.Forms.Label()
+        LastUpdatedLabel = New System.Windows.Forms.Label()
+        HousingNoLabel = New System.Windows.Forms.Label()
+        CType(Me.EmpHousingBindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.MyDataSet, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.EmpPayeeBindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.EmployeeBindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SplitContainer2.Panel1.SuspendLayout()
+        Me.SplitContainer2.Panel2.SuspendLayout()
+        Me.SplitContainer2.SuspendLayout()
+        Me.SuspendLayout()
+        '
+        'EmployerOwnLabel
+        '
+        EmployerOwnLabel.AutoSize = True
+        EmployerOwnLabel.Location = New System.Drawing.Point(7, 96)
+        EmployerOwnLabel.Name = "EmployerOwnLabel"
+        EmployerOwnLabel.Size = New System.Drawing.Size(78, 13)
+        EmployerOwnLabel.TabIndex = 36
+        EmployerOwnLabel.Text = "Employer Own:"
+        '
+        'PayeeIDLabel
+        '
+        PayeeIDLabel.AutoSize = True
+        PayeeIDLabel.Location = New System.Drawing.Point(7, 68)
+        PayeeIDLabel.Name = "PayeeIDLabel"
+        PayeeIDLabel.Size = New System.Drawing.Size(43, 13)
+        PayeeIDLabel.TabIndex = 34
+        PayeeIDLabel.Text = "Payee :"
+        '
+        'EmployeeIDLabel
+        '
+        EmployeeIDLabel.AutoSize = True
+        EmployeeIDLabel.Location = New System.Drawing.Point(7, 13)
+        EmployeeIDLabel.Name = "EmployeeIDLabel"
+        EmployeeIDLabel.Size = New System.Drawing.Size(59, 13)
+        EmployeeIDLabel.TabIndex = 2
+        EmployeeIDLabel.Text = "Employee :"
+        '
+        'RentEmployeeLabel
+        '
+        RentEmployeeLabel.AutoSize = True
+        RentEmployeeLabel.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.EmpHousingBindingSource, "EmployeeRent", True))
+        RentEmployeeLabel.Location = New System.Drawing.Point(7, 124)
+        RentEmployeeLabel.Name = "RentEmployeeLabel"
+        RentEmployeeLabel.Size = New System.Drawing.Size(36, 13)
+        RentEmployeeLabel.TabIndex = 4
+        RentEmployeeLabel.Text = "Rent :"
+        '
+        'EmpHousingBindingSource
+        '
+        Me.EmpHousingBindingSource.DataMember = "EmpHousing"
+        Me.EmpHousingBindingSource.DataSource = Me.MyDataSet
+        '
+        'MyDataSet
+        '
+        Me.MyDataSet.DataSetName = "MainDataSet"
+        Me.MyDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema
+        '
+        'MarketValueLabel
+        '
+        MarketValueLabel.AutoSize = True
+        MarketValueLabel.Location = New System.Drawing.Point(7, 150)
+        MarketValueLabel.Name = "MarketValueLabel"
+        MarketValueLabel.Size = New System.Drawing.Size(73, 13)
+        MarketValueLabel.TabIndex = 6
+        MarketValueLabel.Text = "Market Value:"
+        '
+        'EmpHouseIDLabel
+        '
+        EmpHouseIDLabel.AutoSize = True
+        EmpHouseIDLabel.Location = New System.Drawing.Point(8, 59)
+        EmpHouseIDLabel.Name = "EmpHouseIDLabel"
+        EmpHouseIDLabel.Size = New System.Drawing.Size(79, 13)
+        EmpHouseIDLabel.TabIndex = 0
+        EmpHouseIDLabel.Text = "Emp House ID:"
+        EmpHouseIDLabel.Visible = False
+        '
+        'LastUpdatedLabel
+        '
+        LastUpdatedLabel.AutoSize = True
+        LastUpdatedLabel.Location = New System.Drawing.Point(8, 143)
+        LastUpdatedLabel.Name = "LastUpdatedLabel"
+        LastUpdatedLabel.Size = New System.Drawing.Size(74, 13)
+        LastUpdatedLabel.TabIndex = 8
+        LastUpdatedLabel.Text = "Last Updated:"
+        LastUpdatedLabel.Visible = False
+        '
+        'HousingNoLabel
+        '
+        HousingNoLabel.AutoSize = True
+        HousingNoLabel.Location = New System.Drawing.Point(7, 40)
+        HousingNoLabel.Name = "HousingNoLabel"
+        HousingNoLabel.Size = New System.Drawing.Size(66, 13)
+        HousingNoLabel.TabIndex = 37
+        HousingNoLabel.Text = "Housing No:"
+        '
+        'EmpPayeeBindingSource
+        '
+        Me.EmpPayeeBindingSource.DataMember = "Employee"
+        Me.EmpPayeeBindingSource.DataSource = Me.MyDataSet
+        '
+        'EmpPayeeTableAdapter
+        '
+        Me.EmpPayeeTableAdapter.ClearBeforeFill = True
+        '
+        'EmpHousingTableAdapter
+        '
+        Me.EmpHousingTableAdapter.ClearBeforeFill = True
+        '
+        'EmployeeBindingSource
+        '
+        Me.EmployeeBindingSource.DataMember = "Employee"
+        Me.EmployeeBindingSource.DataSource = Me.MyDataSet
+        '
+        'EmployeeTableAdapter
+        '
+        Me.EmployeeTableAdapter.ClearBeforeFill = True
+        '
+        'EmployerOwnCheckBox
+        '
+        Me.EmployerOwnCheckBox.DataBindings.Add(New System.Windows.Forms.Binding("CheckState", Me.EmpHousingBindingSource, "EmployerOwn", True))
+        Me.EmployerOwnCheckBox.Location = New System.Drawing.Point(95, 91)
+        Me.EmployerOwnCheckBox.Name = "EmployerOwnCheckBox"
+        Me.EmployerOwnCheckBox.Size = New System.Drawing.Size(17, 24)
+        Me.EmployerOwnCheckBox.TabIndex = 37
+        '
+        'AddPayeeButton
+        '
+        Me.AddPayeeButton.Location = New System.Drawing.Point(351, 63)
+        Me.AddPayeeButton.Name = "AddPayeeButton"
+        Me.AddPayeeButton.Size = New System.Drawing.Size(21, 22)
+        Me.AddPayeeButton.TabIndex = 36
+        Me.AddPayeeButton.Text = "+"
+        Me.AddPayeeButton.UseVisualStyleBackColor = True
+        '
+        'PayeeIDComboBox
+        '
+        Me.PayeeIDComboBox.DataBindings.Add(New System.Windows.Forms.Binding("SelectedValue", Me.EmpHousingBindingSource, "PayeeID", True))
+        Me.PayeeIDComboBox.DataSource = Me.EmpPayeeBindingSource
+        Me.PayeeIDComboBox.DisplayMember = "Surname"
+        Me.PayeeIDComboBox.FormattingEnabled = True
+        Me.PayeeIDComboBox.Location = New System.Drawing.Point(95, 64)
+        Me.PayeeIDComboBox.Name = "PayeeIDComboBox"
+        Me.PayeeIDComboBox.Size = New System.Drawing.Size(252, 21)
+        Me.PayeeIDComboBox.TabIndex = 1
+        Me.PayeeIDComboBox.ValueMember = "EmployeeID"
+        '
+        'EmployeeIDComboBox
+        '
+        Me.EmployeeIDComboBox.DataBindings.Add(New System.Windows.Forms.Binding("SelectedValue", Me.EmpHousingBindingSource, "EmployeeID", True))
+        Me.EmployeeIDComboBox.DataSource = Me.EmployeeBindingSource
+        Me.EmployeeIDComboBox.DisplayMember = "Surname"
+        Me.EmployeeIDComboBox.FormattingEnabled = True
+        Me.EmployeeIDComboBox.Location = New System.Drawing.Point(95, 10)
+        Me.EmployeeIDComboBox.Name = "EmployeeIDComboBox"
+        Me.EmployeeIDComboBox.Size = New System.Drawing.Size(277, 21)
+        Me.EmployeeIDComboBox.TabIndex = 0
+        Me.EmployeeIDComboBox.ValueMember = "EmployeeID"
+        '
+        'RentEmployeeTextBox
+        '
+        Me.RentEmployeeTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.EmpHousingBindingSource, "EmployeeRent", True))
+        Me.RentEmployeeTextBox.Location = New System.Drawing.Point(95, 121)
+        Me.RentEmployeeTextBox.Name = "RentEmployeeTextBox"
+        Me.RentEmployeeTextBox.Size = New System.Drawing.Size(277, 20)
+        Me.RentEmployeeTextBox.TabIndex = 2
+        '
+        'MarketValueTextBox
+        '
+        Me.MarketValueTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.EmpHousingBindingSource, "MarketValue", True))
+        Me.MarketValueTextBox.Location = New System.Drawing.Point(95, 147)
+        Me.MarketValueTextBox.Name = "MarketValueTextBox"
+        Me.MarketValueTextBox.Size = New System.Drawing.Size(277, 20)
+        Me.MarketValueTextBox.TabIndex = 3
+        '
+        'CloneCheckBox
+        '
+        Me.CloneCheckBox.AutoSize = True
+        Me.CloneCheckBox.Location = New System.Drawing.Point(12, 101)
+        Me.CloneCheckBox.Name = "CloneCheckBox"
+        Me.CloneCheckBox.Size = New System.Drawing.Size(53, 17)
+        Me.CloneCheckBox.TabIndex = 2
+        Me.CloneCheckBox.Text = "Clone"
+        Me.CloneCheckBox.UseVisualStyleBackColor = True
+        Me.CloneCheckBox.Visible = False
+        '
+        'EmpHouseIDTextBox
+        '
+        Me.EmpHouseIDTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.EmpHousingBindingSource, "EmpHouseID", True))
+        Me.EmpHouseIDTextBox.Location = New System.Drawing.Point(12, 75)
+        Me.EmpHouseIDTextBox.Name = "EmpHouseIDTextBox"
+        Me.EmpHouseIDTextBox.Size = New System.Drawing.Size(47, 20)
+        Me.EmpHouseIDTextBox.TabIndex = 1
+        Me.EmpHouseIDTextBox.Visible = False
+        '
+        'CancelBtn
+        '
+        Me.CancelBtn.Anchor = CType((System.Windows.Forms.AnchorStyles.Bottom Or System.Windows.Forms.AnchorStyles.Left), System.Windows.Forms.AnchorStyles)
+        Me.CancelBtn.Location = New System.Drawing.Point(12, 321)
+        Me.CancelBtn.Name = "CancelBtn"
+        Me.CancelBtn.Size = New System.Drawing.Size(75, 23)
+        Me.CancelBtn.TabIndex = 1
+        Me.CancelBtn.Text = "Cancel"
+        Me.CancelBtn.UseVisualStyleBackColor = True
+        '
+        'SaveButton
+        '
+        Me.SaveButton.Location = New System.Drawing.Point(12, 10)
+        Me.SaveButton.Name = "SaveButton"
+        Me.SaveButton.Size = New System.Drawing.Size(75, 23)
+        Me.SaveButton.TabIndex = 0
+        Me.SaveButton.Text = "Save"
+        Me.SaveButton.UseVisualStyleBackColor = True
+        '
+        'LastUpdatedDateTimePicker
+        '
+        Me.LastUpdatedDateTimePicker.DataBindings.Add(New System.Windows.Forms.Binding("Value", Me.EmpHousingBindingSource, "LastUpdated", True))
+        Me.LastUpdatedDateTimePicker.Location = New System.Drawing.Point(11, 159)
+        Me.LastUpdatedDateTimePicker.Name = "LastUpdatedDateTimePicker"
+        Me.LastUpdatedDateTimePicker.Size = New System.Drawing.Size(57, 20)
+        Me.LastUpdatedDateTimePicker.TabIndex = 9
+        Me.LastUpdatedDateTimePicker.Visible = False
+        '
+        'SplitContainer2
+        '
+        Me.SplitContainer2.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
+        Me.SplitContainer2.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.SplitContainer2.FixedPanel = System.Windows.Forms.FixedPanel.Panel2
+        Me.SplitContainer2.IsSplitterFixed = True
+        Me.SplitContainer2.Location = New System.Drawing.Point(0, 0)
+        Me.SplitContainer2.Name = "SplitContainer2"
+        '
+        'SplitContainer2.Panel1
+        '
+        Me.SplitContainer2.Panel1.Controls.Add(HousingNoLabel)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.HousingNoTextBox)
+        Me.SplitContainer2.Panel1.Controls.Add(EmployerOwnLabel)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.EmployeeIDComboBox)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.EmployerOwnCheckBox)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.MarketValueTextBox)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.AddPayeeButton)
+        Me.SplitContainer2.Panel1.Controls.Add(MarketValueLabel)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.PayeeIDComboBox)
+        Me.SplitContainer2.Panel1.Controls.Add(Me.RentEmployeeTextBox)
+        Me.SplitContainer2.Panel1.Controls.Add(PayeeIDLabel)
+        Me.SplitContainer2.Panel1.Controls.Add(RentEmployeeLabel)
+        Me.SplitContainer2.Panel1.Controls.Add(EmployeeIDLabel)
+        '
+        'SplitContainer2.Panel2
+        '
+        Me.SplitContainer2.Panel2.Controls.Add(EmpHouseIDLabel)
+        Me.SplitContainer2.Panel2.Controls.Add(Me.SaveButton)
+        Me.SplitContainer2.Panel2.Controls.Add(Me.CloneCheckBox)
+        Me.SplitContainer2.Panel2.Controls.Add(LastUpdatedLabel)
+        Me.SplitContainer2.Panel2.Controls.Add(Me.EmpHouseIDTextBox)
+        Me.SplitContainer2.Panel2.Controls.Add(Me.LastUpdatedDateTimePicker)
+        Me.SplitContainer2.Panel2.Controls.Add(Me.CancelBtn)
+        Me.SplitContainer2.Size = New System.Drawing.Size(629, 354)
+        Me.SplitContainer2.SplitterDistance = 525
+        Me.SplitContainer2.TabIndex = 25
+        '
+        'HousingNoTextBox
+        '
+        Me.HousingNoTextBox.DataBindings.Add(New System.Windows.Forms.Binding("Text", Me.EmpHousingBindingSource, "HousingNo", True))
+        Me.HousingNoTextBox.Location = New System.Drawing.Point(95, 37)
+        Me.HousingNoTextBox.Name = "HousingNoTextBox"
+        Me.HousingNoTextBox.Size = New System.Drawing.Size(277, 20)
+        Me.HousingNoTextBox.TabIndex = 38
+        '
+        'TableAdapterManager
+        '
+        Me.TableAdapterManager.AcBSTypeTableAdapter = Nothing
+        Me.TableAdapterManager.AccountsTableAdapter = Nothing
+        Me.TableAdapterManager.AccountTableAdapter = Nothing
+        Me.TableAdapterManager.AccountTypeTableAdapter = Nothing
+        Me.TableAdapterManager.AcHeadingTableAdapter = Nothing
+        Me.TableAdapterManager.ActPostingTableAdapter = Nothing
+        Me.TableAdapterManager.AdvancesTableAdapter = Nothing
+        Me.TableAdapterManager.AnnDetailsTableAdapter = Nothing
+        Me.TableAdapterManager.AnniversaryTableAdapter = Nothing
+        Me.TableAdapterManager.AuditTrailTableAdapter = Nothing
+        Me.TableAdapterManager.BackupDataSetBeforeUpdate = False
+        Me.TableAdapterManager.BankListTableAdapter = Nothing
+        Me.TableAdapterManager.BudgetTableAdapter = Nothing
+        Me.TableAdapterManager.CalendarDayTableAdapter = Nothing
+        Me.TableAdapterManager.CalendarMonthTableAdapter = Nothing
+        Me.TableAdapterManager.CalendarYearTableAdapter = Nothing
+        Me.TableAdapterManager.ClassOfTransTableAdapter = Nothing
+        Me.TableAdapterManager.ClientCategoryTableAdapter = Nothing
+        Me.TableAdapterManager.CompanyInfoTableAdapter = Nothing
+        Me.TableAdapterManager.ConstantTableAdapter = Nothing
+        Me.TableAdapterManager.CountryTableAdapter = Nothing
+        Me.TableAdapterManager.CurrencyTableAdapter = Nothing
+        Me.TableAdapterManager.CustomerNoteTableAdapter = Nothing
+        Me.TableAdapterManager.CustomerOverPaymentTableAdapter = Nothing
+        Me.TableAdapterManager.CustomerTableAdapter = Nothing
+        Me.TableAdapterManager.DepartmentTableAdapter = Nothing
+        Me.TableAdapterManager.DepreciationMethodTableAdapter = Nothing
+        Me.TableAdapterManager.DrCrTableAdapter = Nothing
+        Me.TableAdapterManager.EmailTableAdapter = Nothing
+        Me.TableAdapterManager.EmpAllowancesTableAdapter = Nothing
+        Me.TableAdapterManager.EmpAllowTypeTableAdapter = Nothing
+        Me.TableAdapterManager.EmpCarTableAdapter = Nothing
+        Me.TableAdapterManager.EmpCategoryTableAdapter = Nothing
+        Me.TableAdapterManager.EmpDeductionsTableAdapter = Nothing
+        Me.TableAdapterManager.EmpDependantTableAdapter = Nothing
+        Me.TableAdapterManager.EmpEducInsureTableAdapter = Nothing
+        Me.TableAdapterManager.EmpFeesTableAdapter = Nothing
+        Me.TableAdapterManager.EmpFurnitureTableAdapter = Nothing
+        Me.TableAdapterManager.EmpHELBTableAdapter = Nothing
+        Me.TableAdapterManager.EmpHOSPTableAdapter = Nothing
+        Me.TableAdapterManager.EmpHousingTableAdapter = Me.EmpHousingTableAdapter
+        Me.TableAdapterManager.EmpIntRateTableAdapter = Nothing
+        Me.TableAdapterManager.EmpLeaveDaysTableAdapter = Nothing
+        Me.TableAdapterManager.EmpLeaveTableAdapter = Nothing
+        Me.TableAdapterManager.EmpLifeInsureTableAdapter = Nothing
+        Me.TableAdapterManager.EmpLoanTableAdapter = Nothing
+        Me.TableAdapterManager.EmployeeBankTableAdapter = Nothing
+        Me.TableAdapterManager.EmployeeProjectTableAdapter = Nothing
+        Me.TableAdapterManager.EmployeeTableAdapter = Me.EmployeeTableAdapter
+        Me.TableAdapterManager.EmpLumpsumDetailTableAdapter = Nothing
+        Me.TableAdapterManager.EmpLumpsumTableAdapter = Nothing
+        Me.TableAdapterManager.EmpMedicalTableAdapter = Nothing
+        Me.TableAdapterManager.EmpOwnerOccupiedTableAdapter = Nothing
+        Me.TableAdapterManager.EmpPayeeTableAdapter = Me.EmpPayeeTableAdapter
+        Me.TableAdapterManager.EmpPensionTableAdapter = Nothing
+        Me.TableAdapterManager.EmpSACCOTableAdapter = Nothing
+        Me.TableAdapterManager.EmpSalaryTableAdapter = Nothing
+        Me.TableAdapterManager.EmpScaleTableAdapter = Nothing
+        Me.TableAdapterManager.EmpTerminateTableAdapter = Nothing
+        Me.TableAdapterManager.EmpTimeSheetTableAdapter = Nothing
+        Me.TableAdapterManager.FrequencyTableAdapter = Nothing
+        Me.TableAdapterManager.FYEndTableAdapter = Nothing
+        Me.TableAdapterManager.h_AssignmentStatusTableAdapter = Nothing
+        Me.TableAdapterManager.h_AssignmentTableAdapter = Nothing
+        Me.TableAdapterManager.h_AssignmentTypeTableAdapter = Nothing
+        Me.TableAdapterManager.h_DisciplineStageTableAdapter = Nothing
+        Me.TableAdapterManager.h_DisciplineTableAdapter = Nothing
+        Me.TableAdapterManager.h_EmpAssignmentTableAdapter = Nothing
+        Me.TableAdapterManager.h_EmployeeItemTableAdapter = Nothing
+        Me.TableAdapterManager.h_InterviewTableAdapter = Nothing
+        Me.TableAdapterManager.h_LeaveApplicationTableAdapter = Nothing
+        Me.TableAdapterManager.h_LeaveStatusTableAdapter = Nothing
+        Me.TableAdapterManager.h_LeaveTypesTableAdapter = Nothing
+        Me.TableAdapterManager.h_TerminateTableAdapter = Nothing
+        Me.TableAdapterManager.h_TerminationTableAdapter = Nothing
+        Me.TableAdapterManager.h_VacancyAppStatusTableAdapter = Nothing
+        Me.TableAdapterManager.h_VacancyTableAdapter = Nothing
+        Me.TableAdapterManager.IntervalsTableAdapter = Nothing
+        Me.TableAdapterManager.ItemGroupTableAdapter = Nothing
+        Me.TableAdapterManager.ItemsTableAdapter = Nothing
+        Me.TableAdapterManager.ItemTypesTableAdapter = Nothing
+        Me.TableAdapterManager.JournalBSTableAdapter = Nothing
+        Me.TableAdapterManager.JournalPLTableAdapter = Nothing
+        Me.TableAdapterManager.JournalTableAdapter = Nothing
+        Me.TableAdapterManager.JTableNameTableAdapter = Nothing
+        Me.TableAdapterManager.LeaseAgreementTableAdapter = Nothing
+        Me.TableAdapterManager.LetterTableAdapter = Nothing
+        Me.TableAdapterManager.LoginsTableAdapter = Nothing
+        Me.TableAdapterManager.NextOfKinTableAdapter = Nothing
+        Me.TableAdapterManager.NHIFCatTableAdapter = Nothing
+        Me.TableAdapterManager.NHIFNewCatTableAdapter = Nothing
+        Me.TableAdapterManager.OperationTableAdapter = Nothing
+        Me.TableAdapterManager.OtherTableAdapter = Nothing
+        Me.TableAdapterManager.PasswordQuizTableAdapter = Nothing
+        Me.TableAdapterManager.PaymentDetailsTableAdapter = Nothing
+        Me.TableAdapterManager.PaymentTableAdapter = Nothing
+        Me.TableAdapterManager.PayrollItemsTableAdapter = Nothing
+        Me.TableAdapterManager.PayrollItemTypeIDTableAdapter = Nothing
+        Me.TableAdapterManager.PayrollMonthTableAdapter = Nothing
+        Me.TableAdapterManager.PayrollReturnsTableAdapter = Nothing
+        Me.TableAdapterManager.PayrollYearTableAdapter = Nothing
+        Me.TableAdapterManager.PayslipItemsTableAdapter = Nothing
+        Me.TableAdapterManager.PaySlipTableAdapter = Nothing
+        Me.TableAdapterManager.ProjectsTableAdapter = Nothing
+        Me.TableAdapterManager.ProjectTableAdapter = Nothing
+        Me.TableAdapterManager.ProviderTableAdapter = Nothing
+        Me.TableAdapterManager.PymtMethodTableAdapter = Nothing
+        Me.TableAdapterManager.QualificationTableAdapter = Nothing
+        Me.TableAdapterManager.ReconciliationTableAdapter = Nothing
+        Me.TableAdapterManager.RegistrationTableAdapter = Nothing
+        Me.TableAdapterManager.ReminderActionsTableAdapter = Nothing
+        Me.TableAdapterManager.RemindersTableAdapter = Nothing
+        Me.TableAdapterManager.RemindRetireTableAdapter = Nothing
+        Me.TableAdapterManager.ReviewerTableAdapter = Nothing
+        Me.TableAdapterManager.RoleTableAdapter = Nothing
+        Me.TableAdapterManager.SchedulerTableAdapter = Nothing
+        Me.TableAdapterManager.smsTableAdapter = Nothing
+        Me.TableAdapterManager.SoftwareListTableAdapter = Nothing
+        Me.TableAdapterManager.StockTableAdapter = Nothing
+        Me.TableAdapterManager.SupplierOverPaymentTableAdapter = Nothing
+        Me.TableAdapterManager.TaxCodeTableAdapter = Nothing
+        Me.TableAdapterManager.testTableAdapter = Nothing
+        Me.TableAdapterManager.TitleTableAdapter = Nothing
+        Me.TableAdapterManager.TransTypeTableAdapter = Nothing
+        Me.TableAdapterManager.UpdateOrder = ChurchManagement.MainDataSetTableAdapters.TableAdapterManager.UpdateOrderOption.InsertUpdateDelete
+        Me.TableAdapterManager.UserAppFunctionsTableAdapter = Nothing
+        Me.TableAdapterManager.UserBankingTableAdapter = Nothing
+        Me.TableAdapterManager.UserCoInfoTableAdapter = Nothing
+        Me.TableAdapterManager.UserFinancialsTableAdapter = Nothing
+        Me.TableAdapterManager.UserModulesTableAdapter = Nothing
+        Me.TableAdapterManager.UserPaymentTableAdapter = Nothing
+        Me.TableAdapterManager.UserRecordsTableAdapter = Nothing
+        Me.TableAdapterManager.UserRegistrationTableAdapter = Nothing
+        Me.TableAdapterManager.UserRoleTableAdapter = Nothing
+        Me.TableAdapterManager.UserSellerTableAdapter = Nothing
+        Me.TableAdapterManager.UsersTableAdapter = Nothing
+        Me.TableAdapterManager.ValuationMethodTableAdapter = Nothing
+        '
+        'EmpHousingDialog
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.ClientSize = New System.Drawing.Size(629, 354)
+        Me.Controls.Add(Me.SplitContainer2)
+        Me.Icon = CType(resources.GetObject("$this.Icon"), System.Drawing.Icon)
+        Me.Name = "EmpHousingDialog"
+        Me.Text = " Employee Housing Details"
+        CType(Me.EmpHousingBindingSource, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.MyDataSet, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.EmpPayeeBindingSource, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.EmployeeBindingSource, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.SplitContainer2.Panel1.ResumeLayout(False)
+        Me.SplitContainer2.Panel1.PerformLayout()
+        Me.SplitContainer2.Panel2.ResumeLayout(False)
+        Me.SplitContainer2.Panel2.PerformLayout()
+        Me.SplitContainer2.ResumeLayout(False)
+        Me.ResumeLayout(False)
+
+    End Sub
+    Friend WithEvents MyDataSet As MainDataSet
+    Friend WithEvents EmpPayeeBindingSource As System.Windows.Forms.BindingSource
+    Friend WithEvents EmpPayeeTableAdapter As MainDataSetTableAdapters.EmpPayeeTableAdapter
+    Friend WithEvents EmpHousingBindingSource As System.Windows.Forms.BindingSource
+    Friend WithEvents EmpHousingTableAdapter As MainDataSetTableAdapters.EmpHousingTableAdapter
+    Friend WithEvents EmployeeBindingSource As System.Windows.Forms.BindingSource
+    Friend WithEvents EmployeeTableAdapter As MainDataSetTableAdapters.EmployeeTableAdapter
+    Friend WithEvents EmployerOwnCheckBox As System.Windows.Forms.CheckBox
+    Friend WithEvents AddPayeeButton As System.Windows.Forms.Button
+    Friend WithEvents PayeeIDComboBox As System.Windows.Forms.ComboBox
+    Friend WithEvents EmployeeIDComboBox As System.Windows.Forms.ComboBox
+    Friend WithEvents RentEmployeeTextBox As System.Windows.Forms.TextBox
+    Friend WithEvents MarketValueTextBox As System.Windows.Forms.TextBox
+    Friend WithEvents CloneCheckBox As System.Windows.Forms.CheckBox
+    Friend WithEvents EmpHouseIDTextBox As System.Windows.Forms.TextBox
+    Friend WithEvents CancelBtn As System.Windows.Forms.Button
+    Friend WithEvents SaveButton As System.Windows.Forms.Button
+    Friend WithEvents LastUpdatedDateTimePicker As System.Windows.Forms.DateTimePicker
+    Friend WithEvents SplitContainer2 As System.Windows.Forms.SplitContainer
+    Friend WithEvents HousingNoTextBox As System.Windows.Forms.TextBox
+    Friend WithEvents TableAdapterManager As ChurchManagement.MainDataSetTableAdapters.TableAdapterManager
+End Class

@@ -1,0 +1,7 @@
+Stock Issuance
+ On Issuance
+	Dr Stock on Loan (AR)
+	Cr Item Stock
+ On Return
+	Dr Item Stock
+	Cr Stock on Loan (AR)

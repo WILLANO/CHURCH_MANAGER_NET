@@ -1,0 +1,882 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="sumsDataSet" targetNamespace="http://tempuri.org/sumsDataSet.xsd" xmlns:mstns="http://tempuri.org/sumsDataSet.xsd" xmlns="http://tempuri.org/sumsDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="MainConString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="MainConString (MySettings)" PropertyReference="ApplicationSettings.ChurchManagement.My.MySettings.GlobalReference.Default.MainConString" Provider="System.Data.OleDb" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="CompanyInfoTableAdapter" GeneratorDataComponentClassName="CompanyInfoTableAdapter" Name="CompanyInfo" UserDataComponentName="CompanyInfoTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="MainConString (MySettings)" DbObjectName="CompanyInfo" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <DeleteCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>DELETE FROM `CompanyInfo` WHERE ((`CompanyID` = ?) AND ((? = 1 AND `CompanyName` IS NULL) OR (`CompanyName` = ?)) AND ((? = 1 AND `LegalName` IS NULL) OR (`LegalName` = ?)) AND ((? = 1 AND `CompanyInitials` IS NULL) OR (`CompanyInitials` = ?)) AND ((? = 1 AND `RegNo` IS NULL) OR (`RegNo` = ?)) AND ((? = 1 AND `PINNo` IS NULL) OR (`PINNo` = ?)) AND ((? = 1 AND `VATReg` IS NULL) OR (`VATReg` = ?)) AND ((? = 1 AND `GenerateNo` IS NULL) OR (`GenerateNo` = ?)) AND ((? = 1 AND `CurrencyID` IS NULL) OR (`CurrencyID` = ?)) AND ((? = 1 AND `NSSFNo` IS NULL) OR (`NSSFNo` = ?)) AND ((? = 1 AND `NHIFNo` IS NULL) OR (`NHIFNo` = ?)) AND ((? = 1 AND `DateID` IS NULL) OR (`DateID` = ?)) AND ((? = 1 AND `MonthID` IS NULL) OR (`MonthID` = ?)) AND ((? = 1 AND `FYEnd` IS NULL) OR (`FYEnd` = ?)) AND ((? = 1 AND `VATNo` IS NULL) OR (`VATNo` = ?)) AND ((? = 1 AND `LessThan1Wk` IS NULL) OR (`LessThan1Wk` = ?)) AND ((? = 1 AND `LessThan1Month` IS NULL) OR (`LessThan1Month` = ?)) AND ((? = 1 AND `Oneto3Months` IS NULL) OR (`Oneto3Months` = ?)) AND ((? = 1 AND `Threeto12Months` IS NULL) OR (`Threeto12Months` = ?)) AND ((? = 1 AND `Over1Yr` IS NULL) OR (`Over1Yr` = ?)) AND ((? = 1 AND `ShowToall` IS NULL) OR (`ShowToall` = ?)) AND ((? = 1 AND `POBox` IS NULL) OR (`POBox` = ?)) AND ((? = 1 AND `Building` IS NULL) OR (`Building` = ?)) AND ((? = 1 AND `Road` IS NULL) OR (`Road` = ?)) AND ((? = 1 AND `Town` IS NULL) OR (`Town` = ?)) AND ((? = 1 AND `PostalCode` IS NULL) OR (`PostalCode` = ?)) AND ((? = 1 AND `EmailAddress` IS NULL) OR (`EmailAddress` = ?)) AND ((? = 1 AND `Website` IS NULL) OR (`Website` = ?)) AND ((? = 1 AND `Tel1` IS NULL) OR (`Tel1` = ?)) AND ((? = 1 AND `Tel2` IS NULL) OR (`Tel2` = ?)) AND ((? = 1 AND `Tel3` IS NULL) OR (`Tel3` = ?)) AND ((? = 1 AND `Mobile1` IS NULL) OR (`Mobile1` = ?)) AND ((? = 1 AND `Mobile2` IS NULL) OR (`Mobile2` = ?)) AND ((? = 1 AND `Mobile3` IS NULL) OR (`Mobile3` = ?)) AND ((? = 1 AND `Fax1` IS NULL) OR (`Fax1` = ?)) AND ((? = 1 AND `Fax2` IS NULL) OR (`Fax2` = ?)) AND ((? = 1 AND `Fax3` IS NULL) OR (`Fax3` = ?)) AND ((? = 1 AND `LatePymtIntChk` IS NULL) OR (`LatePymtIntChk` = ?)) AND ((? = 1 AND `LatePymtInt` IS NULL) OR (`LatePymtInt` = ?)) AND ((? = 1 AND `CommissionChk` IS NULL) OR (`CommissionChk` = ?)) AND ((? = 1 AND `Commission` IS NULL) OR (`Commission` = ?)) AND ((? = 1 AND `AgencyChk` IS NULL) OR (`AgencyChk` = ?)) AND ((? = 1 AND `Agency` IS NULL) OR (`Agency` = ?)) AND ((? = 1 AND `ContractFeeChk` IS NULL) OR (`ContractFeeChk` = ?)) AND ((? = 1 AND `ContractFee` IS NULL) OR (`ContractFee` = ?)) AND ((? = 1 AND `MemberNoFormat` IS NULL) OR (`MemberNoFormat` = ?)) AND ((? = 1 AND `Approve` IS NULL) OR (`Approve` = ?)) AND ((? = 1 AND `PettyCashMax` IS NULL) OR (`PettyCashMax` = ?)) AND ((? = 1 AND `PettyCashMin` IS NULL) OR (`PettyCashMin` = ?)) AND ((? = 1 AND `LastUpdated` IS NULL) OR (`LastUpdated` = ?)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_CompanyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CompanyName" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_CompanyName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LegalName" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LegalName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CompanyInitials" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_CompanyInitials" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_RegNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_RegNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PINNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_PINNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_VATReg" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_VATReg" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_GenerateNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_GenerateNo" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_NSSFNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_NSSFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_NHIFNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_NHIFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_FYEnd" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="Original_FYEnd" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_VATNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_VATNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LessThan1Wk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LessThan1Wk" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LessThan1Month" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LessThan1Month" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Oneto3Months" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Oneto3Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Threeto12Months" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Threeto12Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Over1Yr" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Over1Yr" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ShowToall" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_ShowToall" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_POBox" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_POBox" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Building" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Building" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Road" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Road" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Town" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Town" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PostalCode" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_PostalCode" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_EmailAddress" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_EmailAddress" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Website" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Website" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LatePymtIntChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_LatePymtIntChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LatePymtInt" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_LatePymtInt" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CommissionChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_CommissionChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Commission" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Commission" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_Commission" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Commission" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_AgencyChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_AgencyChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Agency" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Agency" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_Agency" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Agency" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ContractFeeChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_ContractFeeChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ContractFee" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_ContractFee" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_MemberNoFormat" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_MemberNoFormat" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Approve" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_Approve" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PettyCashMax" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="Original_PettyCashMax" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PettyCashMin" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="Original_PettyCashMin" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LastUpdated" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="Original_LastUpdated" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </DeleteCommand>
+                <InsertCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>INSERT INTO `CompanyInfo` (`CompanyName`, `LegalName`, `CompanyInitials`, `CompanyLogo`, `RegNo`, `PINNo`, `VATReg`, `GenerateNo`, `CurrencyID`, `NSSFNo`, `NHIFNo`, `DateID`, `MonthID`, `FYEnd`, `VATNo`, `LessThan1Wk`, `LessThan1Month`, `Oneto3Months`, `Threeto12Months`, `Over1Yr`, `ShowToall`, `POBox`, `Building`, `Road`, `Town`, `PostalCode`, `EmailAddress`, `Website`, `Tel1`, `Tel2`, `Tel3`, `Mobile1`, `Mobile2`, `Mobile3`, `Fax1`, `Fax2`, `Fax3`, `LatePymtIntChk`, `LatePymtInt`, `CommissionChk`, `Commission`, `AgencyChk`, `Agency`, `ContractFeeChk`, `ContractFee`, `MemberNoFormat`, `Approve`, `PettyCashMax`, `PettyCashMin`, `LastUpdated`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="CompanyName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LegalName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="CompanyInitials" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="CompanyLogo" Precision="0" ProviderType="LongVarBinary" Scale="0" Size="0" SourceColumn="CompanyLogo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="RegNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="PINNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="VATReg" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="GenerateNo" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="NSSFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="NHIFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="FYEnd" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="VATNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LessThan1Wk" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LessThan1Month" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Oneto3Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Threeto12Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Over1Yr" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="ShowToall" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="POBox" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Building" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Road" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Town" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="PostalCode" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="EmailAddress" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Website" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="LatePymtIntChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="LatePymtInt" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="CommissionChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Commission" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Commission" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="AgencyChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Agency" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Agency" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="ContractFeeChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="ContractFee" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="MemberNoFormat" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Approve" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="PettyCashMax" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="PettyCashMin" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="LastUpdated" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="false" SourceVersion="Current" />
+                    </Parameters>
+                  </DbCommand>
+                </InsertCommand>
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT CompanyID, CompanyName, LegalName, CompanyInitials, CompanyLogo, RegNo, PINNo, VATReg, GenerateNo, CurrencyID, NSSFNo, NHIFNo, DateID, MonthID, FYEnd, VATNo, LessThan1Wk, LessThan1Month, Oneto3Months, Threeto12Months, Over1Yr, ShowToall, POBox, Building, Road, Town, PostalCode, EmailAddress, Website, Tel1, Tel2, Tel3, Mobile1, Mobile2, Mobile3, Fax1, Fax2, Fax3, LatePymtIntChk, LatePymtInt, CommissionChk, Commission, AgencyChk, Agency, ContractFeeChk, ContractFee, MemberNoFormat, Approve, PettyCashMax, PettyCashMin, LastUpdated FROM CompanyInfo</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+                <UpdateCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>UPDATE `CompanyInfo` SET `CompanyName` = ?, `LegalName` = ?, `CompanyInitials` = ?, `CompanyLogo` = ?, `RegNo` = ?, `PINNo` = ?, `VATReg` = ?, `GenerateNo` = ?, `CurrencyID` = ?, `NSSFNo` = ?, `NHIFNo` = ?, `DateID` = ?, `MonthID` = ?, `FYEnd` = ?, `VATNo` = ?, `LessThan1Wk` = ?, `LessThan1Month` = ?, `Oneto3Months` = ?, `Threeto12Months` = ?, `Over1Yr` = ?, `ShowToall` = ?, `POBox` = ?, `Building` = ?, `Road` = ?, `Town` = ?, `PostalCode` = ?, `EmailAddress` = ?, `Website` = ?, `Tel1` = ?, `Tel2` = ?, `Tel3` = ?, `Mobile1` = ?, `Mobile2` = ?, `Mobile3` = ?, `Fax1` = ?, `Fax2` = ?, `Fax3` = ?, `LatePymtIntChk` = ?, `LatePymtInt` = ?, `CommissionChk` = ?, `Commission` = ?, `AgencyChk` = ?, `Agency` = ?, `ContractFeeChk` = ?, `ContractFee` = ?, `MemberNoFormat` = ?, `Approve` = ?, `PettyCashMax` = ?, `PettyCashMin` = ?, `LastUpdated` = ? WHERE ((`CompanyID` = ?) AND ((? = 1 AND `CompanyName` IS NULL) OR (`CompanyName` = ?)) AND ((? = 1 AND `LegalName` IS NULL) OR (`LegalName` = ?)) AND ((? = 1 AND `CompanyInitials` IS NULL) OR (`CompanyInitials` = ?)) AND ((? = 1 AND `RegNo` IS NULL) OR (`RegNo` = ?)) AND ((? = 1 AND `PINNo` IS NULL) OR (`PINNo` = ?)) AND ((? = 1 AND `VATReg` IS NULL) OR (`VATReg` = ?)) AND ((? = 1 AND `GenerateNo` IS NULL) OR (`GenerateNo` = ?)) AND ((? = 1 AND `CurrencyID` IS NULL) OR (`CurrencyID` = ?)) AND ((? = 1 AND `NSSFNo` IS NULL) OR (`NSSFNo` = ?)) AND ((? = 1 AND `NHIFNo` IS NULL) OR (`NHIFNo` = ?)) AND ((? = 1 AND `DateID` IS NULL) OR (`DateID` = ?)) AND ((? = 1 AND `MonthID` IS NULL) OR (`MonthID` = ?)) AND ((? = 1 AND `FYEnd` IS NULL) OR (`FYEnd` = ?)) AND ((? = 1 AND `VATNo` IS NULL) OR (`VATNo` = ?)) AND ((? = 1 AND `LessThan1Wk` IS NULL) OR (`LessThan1Wk` = ?)) AND ((? = 1 AND `LessThan1Month` IS NULL) OR (`LessThan1Month` = ?)) AND ((? = 1 AND `Oneto3Months` IS NULL) OR (`Oneto3Months` = ?)) AND ((? = 1 AND `Threeto12Months` IS NULL) OR (`Threeto12Months` = ?)) AND ((? = 1 AND `Over1Yr` IS NULL) OR (`Over1Yr` = ?)) AND ((? = 1 AND `ShowToall` IS NULL) OR (`ShowToall` = ?)) AND ((? = 1 AND `POBox` IS NULL) OR (`POBox` = ?)) AND ((? = 1 AND `Building` IS NULL) OR (`Building` = ?)) AND ((? = 1 AND `Road` IS NULL) OR (`Road` = ?)) AND ((? = 1 AND `Town` IS NULL) OR (`Town` = ?)) AND ((? = 1 AND `PostalCode` IS NULL) OR (`PostalCode` = ?)) AND ((? = 1 AND `EmailAddress` IS NULL) OR (`EmailAddress` = ?)) AND ((? = 1 AND `Website` IS NULL) OR (`Website` = ?)) AND ((? = 1 AND `Tel1` IS NULL) OR (`Tel1` = ?)) AND ((? = 1 AND `Tel2` IS NULL) OR (`Tel2` = ?)) AND ((? = 1 AND `Tel3` IS NULL) OR (`Tel3` = ?)) AND ((? = 1 AND `Mobile1` IS NULL) OR (`Mobile1` = ?)) AND ((? = 1 AND `Mobile2` IS NULL) OR (`Mobile2` = ?)) AND ((? = 1 AND `Mobile3` IS NULL) OR (`Mobile3` = ?)) AND ((? = 1 AND `Fax1` IS NULL) OR (`Fax1` = ?)) AND ((? = 1 AND `Fax2` IS NULL) OR (`Fax2` = ?)) AND ((? = 1 AND `Fax3` IS NULL) OR (`Fax3` = ?)) AND ((? = 1 AND `LatePymtIntChk` IS NULL) OR (`LatePymtIntChk` = ?)) AND ((? = 1 AND `LatePymtInt` IS NULL) OR (`LatePymtInt` = ?)) AND ((? = 1 AND `CommissionChk` IS NULL) OR (`CommissionChk` = ?)) AND ((? = 1 AND `Commission` IS NULL) OR (`Commission` = ?)) AND ((? = 1 AND `AgencyChk` IS NULL) OR (`AgencyChk` = ?)) AND ((? = 1 AND `Agency` IS NULL) OR (`Agency` = ?)) AND ((? = 1 AND `ContractFeeChk` IS NULL) OR (`ContractFeeChk` = ?)) AND ((? = 1 AND `ContractFee` IS NULL) OR (`ContractFee` = ?)) AND ((? = 1 AND `MemberNoFormat` IS NULL) OR (`MemberNoFormat` = ?)) AND ((? = 1 AND `Approve` IS NULL) OR (`Approve` = ?)) AND ((? = 1 AND `PettyCashMax` IS NULL) OR (`PettyCashMax` = ?)) AND ((? = 1 AND `PettyCashMin` IS NULL) OR (`PettyCashMin` = ?)) AND ((? = 1 AND `LastUpdated` IS NULL) OR (`LastUpdated` = ?)))</CommandText>
+                    <Parameters>
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="CompanyName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LegalName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="CompanyInitials" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Binary" Direction="Input" ParameterName="CompanyLogo" Precision="0" ProviderType="LongVarBinary" Scale="0" Size="0" SourceColumn="CompanyLogo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="RegNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="PINNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="VATReg" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="GenerateNo" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="NSSFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="NHIFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="FYEnd" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="VATNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LessThan1Wk" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="LessThan1Month" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Oneto3Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Threeto12Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Over1Yr" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="ShowToall" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="POBox" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Building" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Road" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Town" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="PostalCode" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="EmailAddress" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Website" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Tel3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Mobile3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Fax3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="LatePymtIntChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="LatePymtInt" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="CommissionChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Commission" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Commission" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="AgencyChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Agency" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Agency" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="ContractFeeChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="ContractFee" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="MemberNoFormat" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Approve" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="PettyCashMax" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="PettyCashMin" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="LastUpdated" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="false" SourceVersion="Current" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_CompanyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CompanyName" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_CompanyName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LegalName" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LegalName" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LegalName" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CompanyInitials" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_CompanyInitials" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="CompanyInitials" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_RegNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_RegNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="RegNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PINNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_PINNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PINNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_VATReg" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_VATReg" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="VATReg" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_GenerateNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_GenerateNo" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="GenerateNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_CurrencyID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CurrencyID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_NSSFNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_NSSFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NSSFNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_NHIFNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_NHIFNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="NHIFNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_DateID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="DateID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="Original_MonthID" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MonthID" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_FYEnd" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="Original_FYEnd" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="FYEnd" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_VATNo" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_VATNo" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="VATNo" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LessThan1Wk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LessThan1Wk" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Wk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LessThan1Month" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_LessThan1Month" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="LessThan1Month" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Oneto3Months" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Oneto3Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Oneto3Months" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Threeto12Months" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Threeto12Months" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Threeto12Months" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Over1Yr" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Over1Yr" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Over1Yr" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ShowToall" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_ShowToall" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ShowToall" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_POBox" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_POBox" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="POBox" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Building" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Building" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Building" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Road" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Road" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Road" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Town" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Town" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Town" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PostalCode" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_PostalCode" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="PostalCode" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_EmailAddress" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_EmailAddress" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="EmailAddress" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Website" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Website" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Website" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Tel3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Tel3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Tel3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Mobile3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Mobile3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Mobile3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax1" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax1" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax1" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax2" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax2" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax2" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Fax3" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_Fax3" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="Fax3" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LatePymtIntChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_LatePymtIntChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="LatePymtIntChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LatePymtInt" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_LatePymtInt" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="LatePymtInt" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_CommissionChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_CommissionChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="CommissionChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Commission" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Commission" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_Commission" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Commission" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_AgencyChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_AgencyChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="AgencyChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Agency" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Agency" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_Agency" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="Agency" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ContractFeeChk" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_ContractFeeChk" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="ContractFeeChk" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_ContractFee" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Decimal" Direction="Input" ParameterName="Original_ContractFee" Precision="21" ProviderType="Numeric" Scale="2" Size="0" SourceColumn="ContractFee" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_MemberNoFormat" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="String" Direction="Input" ParameterName="Original_MemberNoFormat" Precision="0" ProviderType="VarWChar" Scale="0" Size="0" SourceColumn="MemberNoFormat" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_Approve" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="false" AutogeneratedName="" DataSourceName="" DbType="Boolean" Direction="Input" ParameterName="Original_Approve" Precision="0" ProviderType="Boolean" Scale="0" Size="0" SourceColumn="Approve" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PettyCashMax" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="Original_PettyCashMax" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMax" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_PettyCashMin" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Double" Direction="Input" ParameterName="Original_PettyCashMin" Precision="0" ProviderType="Double" Scale="0" Size="0" SourceColumn="PettyCashMin" SourceColumnNullMapping="false" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="Int32" Direction="Input" ParameterName="IsNull_LastUpdated" Precision="0" ProviderType="Integer" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="true" SourceVersion="Original" />
+                      <Parameter AllowDbNull="true" AutogeneratedName="" DataSourceName="" DbType="DateTime" Direction="Input" ParameterName="Original_LastUpdated" Precision="0" ProviderType="Date" Scale="0" Size="0" SourceColumn="LastUpdated" SourceColumnNullMapping="false" SourceVersion="Original" />
+                    </Parameters>
+                  </DbCommand>
+                </UpdateCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="CompanyID" DataSetColumn="CompanyID" />
+              <Mapping SourceColumn="CompanyName" DataSetColumn="CompanyName" />
+              <Mapping SourceColumn="LegalName" DataSetColumn="LegalName" />
+              <Mapping SourceColumn="CompanyInitials" DataSetColumn="CompanyInitials" />
+              <Mapping SourceColumn="CompanyLogo" DataSetColumn="CompanyLogo" />
+              <Mapping SourceColumn="RegNo" DataSetColumn="RegNo" />
+              <Mapping SourceColumn="PINNo" DataSetColumn="PINNo" />
+              <Mapping SourceColumn="VATReg" DataSetColumn="VATReg" />
+              <Mapping SourceColumn="GenerateNo" DataSetColumn="GenerateNo" />
+              <Mapping SourceColumn="CurrencyID" DataSetColumn="CurrencyID" />
+              <Mapping SourceColumn="NSSFNo" DataSetColumn="NSSFNo" />
+              <Mapping SourceColumn="NHIFNo" DataSetColumn="NHIFNo" />
+              <Mapping SourceColumn="DateID" DataSetColumn="DateID" />
+              <Mapping SourceColumn="MonthID" DataSetColumn="MonthID" />
+              <Mapping SourceColumn="FYEnd" DataSetColumn="FYEnd" />
+              <Mapping SourceColumn="VATNo" DataSetColumn="VATNo" />
+              <Mapping SourceColumn="LessThan1Wk" DataSetColumn="LessThan1Wk" />
+              <Mapping SourceColumn="LessThan1Month" DataSetColumn="LessThan1Month" />
+              <Mapping SourceColumn="Oneto3Months" DataSetColumn="Oneto3Months" />
+              <Mapping SourceColumn="Threeto12Months" DataSetColumn="Threeto12Months" />
+              <Mapping SourceColumn="Over1Yr" DataSetColumn="Over1Yr" />
+              <Mapping SourceColumn="ShowToall" DataSetColumn="ShowToall" />
+              <Mapping SourceColumn="POBox" DataSetColumn="POBox" />
+              <Mapping SourceColumn="Building" DataSetColumn="Building" />
+              <Mapping SourceColumn="Road" DataSetColumn="Road" />
+              <Mapping SourceColumn="Town" DataSetColumn="Town" />
+              <Mapping SourceColumn="PostalCode" DataSetColumn="PostalCode" />
+              <Mapping SourceColumn="EmailAddress" DataSetColumn="EmailAddress" />
+              <Mapping SourceColumn="Website" DataSetColumn="Website" />
+              <Mapping SourceColumn="Tel1" DataSetColumn="Tel1" />
+              <Mapping SourceColumn="Tel2" DataSetColumn="Tel2" />
+              <Mapping SourceColumn="Tel3" DataSetColumn="Tel3" />
+              <Mapping SourceColumn="Mobile1" DataSetColumn="Mobile1" />
+              <Mapping SourceColumn="Mobile2" DataSetColumn="Mobile2" />
+              <Mapping SourceColumn="Mobile3" DataSetColumn="Mobile3" />
+              <Mapping SourceColumn="Fax1" DataSetColumn="Fax1" />
+              <Mapping SourceColumn="Fax2" DataSetColumn="Fax2" />
+              <Mapping SourceColumn="Fax3" DataSetColumn="Fax3" />
+              <Mapping SourceColumn="LatePymtIntChk" DataSetColumn="LatePymtIntChk" />
+              <Mapping SourceColumn="LatePymtInt" DataSetColumn="LatePymtInt" />
+              <Mapping SourceColumn="CommissionChk" DataSetColumn="CommissionChk" />
+              <Mapping SourceColumn="Commission" DataSetColumn="Commission" />
+              <Mapping SourceColumn="AgencyChk" DataSetColumn="AgencyChk" />
+              <Mapping SourceColumn="Agency" DataSetColumn="Agency" />
+              <Mapping SourceColumn="ContractFeeChk" DataSetColumn="ContractFeeChk" />
+              <Mapping SourceColumn="ContractFee" DataSetColumn="ContractFee" />
+              <Mapping SourceColumn="MemberNoFormat" DataSetColumn="MemberNoFormat" />
+              <Mapping SourceColumn="Approve" DataSetColumn="Approve" />
+              <Mapping SourceColumn="PettyCashMax" DataSetColumn="PettyCashMax" />
+              <Mapping SourceColumn="PettyCashMin" DataSetColumn="PettyCashMin" />
+              <Mapping SourceColumn="LastUpdated" DataSetColumn="LastUpdated" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="ActivityContributionsQueryTableAdapter" GeneratorDataComponentClassName="ActivityContributionsQueryTableAdapter" Name="ActivityContributionsQuery" UserDataComponentName="ActivityContributionsQueryTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="MainConString (MySettings)" DbObjectName="ActivityContributionsQuery" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT JournalBSID, JournalID, ItemID, Description, Quan, Rate, Amount, TaxID, TaxAmt, AccountID, DrCrID, TransTypeID, Reconciled, ActivityID, AmtDue, Expr1015, StartDate, EndDate, Fee, Budget, Closed, FirstName, MiddleName, Surname, CompanyName, MemberNo, RefNo, isMember, isCustomer, NameID, ItemName, Church, Ministry, MinistryID, isPledge, isCommitment, inKind, TotalAmt, Activity, CustomerID, Email, Tel, Dated, Active, CustomerDetails, JournalNo, ClassID, MemberName, AccountTypeID, Account, AccountItemID, isTransferred, isRemitted, isSent, ItemCode, FundTypeID FROM ActivityContributionsQuery</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="JournalBSID" DataSetColumn="JournalBSID" />
+              <Mapping SourceColumn="JournalID" DataSetColumn="JournalID" />
+              <Mapping SourceColumn="ItemID" DataSetColumn="ItemID" />
+              <Mapping SourceColumn="Description" DataSetColumn="Description" />
+              <Mapping SourceColumn="Quan" DataSetColumn="Quan" />
+              <Mapping SourceColumn="Rate" DataSetColumn="Rate" />
+              <Mapping SourceColumn="Amount" DataSetColumn="Amount" />
+              <Mapping SourceColumn="TaxID" DataSetColumn="TaxID" />
+              <Mapping SourceColumn="TaxAmt" DataSetColumn="TaxAmt" />
+              <Mapping SourceColumn="AccountID" DataSetColumn="AccountID" />
+              <Mapping SourceColumn="DrCrID" DataSetColumn="DrCrID" />
+              <Mapping SourceColumn="TransTypeID" DataSetColumn="TransTypeID" />
+              <Mapping SourceColumn="Reconciled" DataSetColumn="Reconciled" />
+              <Mapping SourceColumn="ActivityID" DataSetColumn="ActivityID" />
+              <Mapping SourceColumn="AmtDue" DataSetColumn="AmtDue" />
+              <Mapping SourceColumn="Expr1015" DataSetColumn="Expr1015" />
+              <Mapping SourceColumn="StartDate" DataSetColumn="StartDate" />
+              <Mapping SourceColumn="EndDate" DataSetColumn="EndDate" />
+              <Mapping SourceColumn="Fee" DataSetColumn="Fee" />
+              <Mapping SourceColumn="Budget" DataSetColumn="Budget" />
+              <Mapping SourceColumn="Closed" DataSetColumn="Closed" />
+              <Mapping SourceColumn="FirstName" DataSetColumn="FirstName" />
+              <Mapping SourceColumn="MiddleName" DataSetColumn="MiddleName" />
+              <Mapping SourceColumn="Surname" DataSetColumn="Surname" />
+              <Mapping SourceColumn="CompanyName" DataSetColumn="CompanyName" />
+              <Mapping SourceColumn="MemberNo" DataSetColumn="MemberNo" />
+              <Mapping SourceColumn="RefNo" DataSetColumn="RefNo" />
+              <Mapping SourceColumn="isMember" DataSetColumn="isMember" />
+              <Mapping SourceColumn="isCustomer" DataSetColumn="isCustomer" />
+              <Mapping SourceColumn="NameID" DataSetColumn="NameID" />
+              <Mapping SourceColumn="ItemName" DataSetColumn="ItemName" />
+              <Mapping SourceColumn="Church" DataSetColumn="Church" />
+              <Mapping SourceColumn="Ministry" DataSetColumn="Ministry" />
+              <Mapping SourceColumn="MinistryID" DataSetColumn="MinistryID" />
+              <Mapping SourceColumn="isPledge" DataSetColumn="isPledge" />
+              <Mapping SourceColumn="isCommitment" DataSetColumn="isCommitment" />
+              <Mapping SourceColumn="inKind" DataSetColumn="inKind" />
+              <Mapping SourceColumn="TotalAmt" DataSetColumn="TotalAmt" />
+              <Mapping SourceColumn="Activity" DataSetColumn="Activity" />
+              <Mapping SourceColumn="CustomerID" DataSetColumn="CustomerID" />
+              <Mapping SourceColumn="Email" DataSetColumn="Email" />
+              <Mapping SourceColumn="Tel" DataSetColumn="Tel" />
+              <Mapping SourceColumn="Dated" DataSetColumn="Dated" />
+              <Mapping SourceColumn="Active" DataSetColumn="Active" />
+              <Mapping SourceColumn="CustomerDetails" DataSetColumn="CustomerDetails" />
+              <Mapping SourceColumn="JournalNo" DataSetColumn="JournalNo" />
+              <Mapping SourceColumn="ClassID" DataSetColumn="ClassID" />
+              <Mapping SourceColumn="MemberName" DataSetColumn="MemberName" />
+              <Mapping SourceColumn="AccountTypeID" DataSetColumn="AccountTypeID" />
+              <Mapping SourceColumn="Account" DataSetColumn="Account" />
+              <Mapping SourceColumn="AccountItemID" DataSetColumn="AccountItemID" />
+              <Mapping SourceColumn="isTransferred" DataSetColumn="isTransferred" />
+              <Mapping SourceColumn="isRemitted" DataSetColumn="isRemitted" />
+              <Mapping SourceColumn="isSent" DataSetColumn="isSent" />
+              <Mapping SourceColumn="ItemCode" DataSetColumn="ItemCode" />
+              <Mapping SourceColumn="FundTypeID" DataSetColumn="FundTypeID" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="sumsDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="sumsDataSet" msprop:Generator_UserDSName="sumsDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CompanyInfo" msprop:Generator_TableClassName="CompanyInfoDataTable" msprop:Generator_TableVarName="tableCompanyInfo" msprop:Generator_TablePropName="CompanyInfo" msprop:Generator_RowDeletingName="CompanyInfoRowDeleting" msprop:Generator_RowChangingName="CompanyInfoRowChanging" msprop:Generator_RowEvHandlerName="CompanyInfoRowChangeEventHandler" msprop:Generator_RowDeletedName="CompanyInfoRowDeleted" msprop:Generator_UserTableName="CompanyInfo" msprop:Generator_RowChangedName="CompanyInfoRowChanged" msprop:Generator_RowEvArgName="CompanyInfoRowChangeEvent" msprop:Generator_RowClassName="CompanyInfoRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CompanyID" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnCompanyID" msprop:Generator_ColumnPropNameInRow="CompanyID" msprop:Generator_ColumnPropNameInTable="CompanyIDColumn" msprop:Generator_UserColumnName="CompanyID" type="xs:int" />
+              <xs:element name="CompanyName" msprop:Generator_ColumnVarNameInTable="columnCompanyName" msprop:Generator_ColumnPropNameInRow="CompanyName" msprop:Generator_ColumnPropNameInTable="CompanyNameColumn" msprop:Generator_UserColumnName="CompanyName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LegalName" msprop:Generator_ColumnVarNameInTable="columnLegalName" msprop:Generator_ColumnPropNameInRow="LegalName" msprop:Generator_ColumnPropNameInTable="LegalNameColumn" msprop:Generator_UserColumnName="LegalName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CompanyInitials" msprop:Generator_ColumnVarNameInTable="columnCompanyInitials" msprop:Generator_ColumnPropNameInRow="CompanyInitials" msprop:Generator_ColumnPropNameInTable="CompanyInitialsColumn" msprop:Generator_UserColumnName="CompanyInitials" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CompanyLogo" msprop:Generator_ColumnVarNameInTable="columnCompanyLogo" msprop:Generator_ColumnPropNameInRow="CompanyLogo" msprop:Generator_ColumnPropNameInTable="CompanyLogoColumn" msprop:Generator_UserColumnName="CompanyLogo" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="RegNo" msprop:Generator_ColumnVarNameInTable="columnRegNo" msprop:Generator_ColumnPropNameInRow="RegNo" msprop:Generator_ColumnPropNameInTable="RegNoColumn" msprop:Generator_UserColumnName="RegNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PINNo" msprop:Generator_ColumnVarNameInTable="columnPINNo" msprop:Generator_ColumnPropNameInRow="PINNo" msprop:Generator_ColumnPropNameInTable="PINNoColumn" msprop:Generator_UserColumnName="PINNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="VATReg" msprop:Generator_ColumnVarNameInTable="columnVATReg" msprop:Generator_ColumnPropNameInRow="VATReg" msprop:Generator_ColumnPropNameInTable="VATRegColumn" msprop:Generator_UserColumnName="VATReg" type="xs:boolean" minOccurs="0" />
+              <xs:element name="GenerateNo" msprop:Generator_ColumnVarNameInTable="columnGenerateNo" msprop:Generator_ColumnPropNameInRow="GenerateNo" msprop:Generator_ColumnPropNameInTable="GenerateNoColumn" msprop:Generator_UserColumnName="GenerateNo" type="xs:boolean" minOccurs="0" />
+              <xs:element name="CurrencyID" msprop:Generator_ColumnVarNameInTable="columnCurrencyID" msprop:Generator_ColumnPropNameInRow="CurrencyID" msprop:Generator_ColumnPropNameInTable="CurrencyIDColumn" msprop:Generator_UserColumnName="CurrencyID" type="xs:int" minOccurs="0" />
+              <xs:element name="NSSFNo" msprop:Generator_ColumnVarNameInTable="columnNSSFNo" msprop:Generator_ColumnPropNameInRow="NSSFNo" msprop:Generator_ColumnPropNameInTable="NSSFNoColumn" msprop:Generator_UserColumnName="NSSFNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="NHIFNo" msprop:Generator_ColumnVarNameInTable="columnNHIFNo" msprop:Generator_ColumnPropNameInRow="NHIFNo" msprop:Generator_ColumnPropNameInTable="NHIFNoColumn" msprop:Generator_UserColumnName="NHIFNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="DateID" msprop:Generator_ColumnVarNameInTable="columnDateID" msprop:Generator_ColumnPropNameInRow="DateID" msprop:Generator_ColumnPropNameInTable="DateIDColumn" msprop:Generator_UserColumnName="DateID" type="xs:int" minOccurs="0" />
+              <xs:element name="MonthID" msprop:Generator_ColumnVarNameInTable="columnMonthID" msprop:Generator_ColumnPropNameInRow="MonthID" msprop:Generator_ColumnPropNameInTable="MonthIDColumn" msprop:Generator_UserColumnName="MonthID" type="xs:int" minOccurs="0" />
+              <xs:element name="FYEnd" msprop:Generator_ColumnVarNameInTable="columnFYEnd" msprop:Generator_ColumnPropNameInRow="FYEnd" msprop:Generator_ColumnPropNameInTable="FYEndColumn" msprop:Generator_UserColumnName="FYEnd" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="VATNo" msprop:Generator_ColumnVarNameInTable="columnVATNo" msprop:Generator_ColumnPropNameInRow="VATNo" msprop:Generator_ColumnPropNameInTable="VATNoColumn" msprop:Generator_UserColumnName="VATNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LessThan1Wk" msprop:Generator_ColumnVarNameInTable="columnLessThan1Wk" msprop:Generator_ColumnPropNameInRow="LessThan1Wk" msprop:Generator_ColumnPropNameInTable="LessThan1WkColumn" msprop:Generator_UserColumnName="LessThan1Wk" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LessThan1Month" msprop:Generator_ColumnVarNameInTable="columnLessThan1Month" msprop:Generator_ColumnPropNameInRow="LessThan1Month" msprop:Generator_ColumnPropNameInTable="LessThan1MonthColumn" msprop:Generator_UserColumnName="LessThan1Month" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Oneto3Months" msprop:Generator_ColumnVarNameInTable="columnOneto3Months" msprop:Generator_ColumnPropNameInRow="Oneto3Months" msprop:Generator_ColumnPropNameInTable="Oneto3MonthsColumn" msprop:Generator_UserColumnName="Oneto3Months" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Threeto12Months" msprop:Generator_ColumnVarNameInTable="columnThreeto12Months" msprop:Generator_ColumnPropNameInRow="Threeto12Months" msprop:Generator_ColumnPropNameInTable="Threeto12MonthsColumn" msprop:Generator_UserColumnName="Threeto12Months" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Over1Yr" msprop:Generator_ColumnVarNameInTable="columnOver1Yr" msprop:Generator_ColumnPropNameInRow="Over1Yr" msprop:Generator_ColumnPropNameInTable="Over1YrColumn" msprop:Generator_UserColumnName="Over1Yr" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ShowToall" msprop:Generator_ColumnVarNameInTable="columnShowToall" msprop:Generator_ColumnPropNameInRow="ShowToall" msprop:Generator_ColumnPropNameInTable="ShowToallColumn" msprop:Generator_UserColumnName="ShowToall" type="xs:boolean" minOccurs="0" />
+              <xs:element name="POBox" msprop:Generator_ColumnVarNameInTable="columnPOBox" msprop:Generator_ColumnPropNameInRow="POBox" msprop:Generator_ColumnPropNameInTable="POBoxColumn" msprop:Generator_UserColumnName="POBox" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Building" msprop:Generator_ColumnVarNameInTable="columnBuilding" msprop:Generator_ColumnPropNameInRow="Building" msprop:Generator_ColumnPropNameInTable="BuildingColumn" msprop:Generator_UserColumnName="Building" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Road" msprop:Generator_ColumnVarNameInTable="columnRoad" msprop:Generator_ColumnPropNameInRow="Road" msprop:Generator_ColumnPropNameInTable="RoadColumn" msprop:Generator_UserColumnName="Road" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Town" msprop:Generator_ColumnVarNameInTable="columnTown" msprop:Generator_ColumnPropNameInRow="Town" msprop:Generator_ColumnPropNameInTable="TownColumn" msprop:Generator_UserColumnName="Town" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PostalCode" msprop:Generator_ColumnVarNameInTable="columnPostalCode" msprop:Generator_ColumnPropNameInRow="PostalCode" msprop:Generator_ColumnPropNameInTable="PostalCodeColumn" msprop:Generator_UserColumnName="PostalCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="EmailAddress" msprop:Generator_ColumnVarNameInTable="columnEmailAddress" msprop:Generator_ColumnPropNameInRow="EmailAddress" msprop:Generator_ColumnPropNameInTable="EmailAddressColumn" msprop:Generator_UserColumnName="EmailAddress" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Website" msprop:Generator_ColumnVarNameInTable="columnWebsite" msprop:Generator_ColumnPropNameInRow="Website" msprop:Generator_ColumnPropNameInTable="WebsiteColumn" msprop:Generator_UserColumnName="Website" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tel1" msprop:Generator_ColumnVarNameInTable="columnTel1" msprop:Generator_ColumnPropNameInRow="Tel1" msprop:Generator_ColumnPropNameInTable="Tel1Column" msprop:Generator_UserColumnName="Tel1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tel2" msprop:Generator_ColumnVarNameInTable="columnTel2" msprop:Generator_ColumnPropNameInRow="Tel2" msprop:Generator_ColumnPropNameInTable="Tel2Column" msprop:Generator_UserColumnName="Tel2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tel3" msprop:Generator_ColumnVarNameInTable="columnTel3" msprop:Generator_ColumnPropNameInRow="Tel3" msprop:Generator_ColumnPropNameInTable="Tel3Column" msprop:Generator_UserColumnName="Tel3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mobile1" msprop:Generator_ColumnVarNameInTable="columnMobile1" msprop:Generator_ColumnPropNameInRow="Mobile1" msprop:Generator_ColumnPropNameInTable="Mobile1Column" msprop:Generator_UserColumnName="Mobile1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mobile2" msprop:Generator_ColumnVarNameInTable="columnMobile2" msprop:Generator_ColumnPropNameInRow="Mobile2" msprop:Generator_ColumnPropNameInTable="Mobile2Column" msprop:Generator_UserColumnName="Mobile2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mobile3" msprop:Generator_ColumnVarNameInTable="columnMobile3" msprop:Generator_ColumnPropNameInRow="Mobile3" msprop:Generator_ColumnPropNameInTable="Mobile3Column" msprop:Generator_UserColumnName="Mobile3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Fax1" msprop:Generator_ColumnVarNameInTable="columnFax1" msprop:Generator_ColumnPropNameInRow="Fax1" msprop:Generator_ColumnPropNameInTable="Fax1Column" msprop:Generator_UserColumnName="Fax1" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Fax2" msprop:Generator_ColumnVarNameInTable="columnFax2" msprop:Generator_ColumnPropNameInRow="Fax2" msprop:Generator_ColumnPropNameInTable="Fax2Column" msprop:Generator_UserColumnName="Fax2" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Fax3" msprop:Generator_ColumnVarNameInTable="columnFax3" msprop:Generator_ColumnPropNameInRow="Fax3" msprop:Generator_ColumnPropNameInTable="Fax3Column" msprop:Generator_UserColumnName="Fax3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LatePymtIntChk" msprop:Generator_ColumnVarNameInTable="columnLatePymtIntChk" msprop:Generator_ColumnPropNameInRow="LatePymtIntChk" msprop:Generator_ColumnPropNameInTable="LatePymtIntChkColumn" msprop:Generator_UserColumnName="LatePymtIntChk" type="xs:boolean" minOccurs="0" />
+              <xs:element name="LatePymtInt" msprop:Generator_ColumnVarNameInTable="columnLatePymtInt" msprop:Generator_ColumnPropNameInRow="LatePymtInt" msprop:Generator_ColumnPropNameInTable="LatePymtIntColumn" msprop:Generator_UserColumnName="LatePymtInt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="CommissionChk" msprop:Generator_ColumnVarNameInTable="columnCommissionChk" msprop:Generator_ColumnPropNameInRow="CommissionChk" msprop:Generator_ColumnPropNameInTable="CommissionChkColumn" msprop:Generator_UserColumnName="CommissionChk" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Commission" msprop:Generator_ColumnVarNameInTable="columnCommission" msprop:Generator_ColumnPropNameInRow="Commission" msprop:Generator_ColumnPropNameInTable="CommissionColumn" msprop:Generator_UserColumnName="Commission" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AgencyChk" msprop:Generator_ColumnVarNameInTable="columnAgencyChk" msprop:Generator_ColumnPropNameInRow="AgencyChk" msprop:Generator_ColumnPropNameInTable="AgencyChkColumn" msprop:Generator_UserColumnName="AgencyChk" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Agency" msprop:Generator_ColumnVarNameInTable="columnAgency" msprop:Generator_ColumnPropNameInRow="Agency" msprop:Generator_ColumnPropNameInTable="AgencyColumn" msprop:Generator_UserColumnName="Agency" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ContractFeeChk" msprop:Generator_ColumnVarNameInTable="columnContractFeeChk" msprop:Generator_ColumnPropNameInRow="ContractFeeChk" msprop:Generator_ColumnPropNameInTable="ContractFeeChkColumn" msprop:Generator_UserColumnName="ContractFeeChk" type="xs:boolean" minOccurs="0" />
+              <xs:element name="ContractFee" msprop:Generator_ColumnVarNameInTable="columnContractFee" msprop:Generator_ColumnPropNameInRow="ContractFee" msprop:Generator_ColumnPropNameInTable="ContractFeeColumn" msprop:Generator_UserColumnName="ContractFee" type="xs:decimal" minOccurs="0" />
+              <xs:element name="MemberNoFormat" msprop:Generator_ColumnVarNameInTable="columnMemberNoFormat" msprop:Generator_ColumnPropNameInRow="MemberNoFormat" msprop:Generator_ColumnPropNameInTable="MemberNoFormatColumn" msprop:Generator_UserColumnName="MemberNoFormat" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Approve" msprop:Generator_ColumnVarNameInTable="columnApprove" msprop:Generator_ColumnPropNameInRow="Approve" msprop:Generator_ColumnPropNameInTable="ApproveColumn" msprop:Generator_UserColumnName="Approve" type="xs:boolean" minOccurs="0" />
+              <xs:element name="PettyCashMax" msprop:Generator_ColumnVarNameInTable="columnPettyCashMax" msprop:Generator_ColumnPropNameInRow="PettyCashMax" msprop:Generator_ColumnPropNameInTable="PettyCashMaxColumn" msprop:Generator_UserColumnName="PettyCashMax" type="xs:double" minOccurs="0" />
+              <xs:element name="PettyCashMin" msprop:Generator_ColumnVarNameInTable="columnPettyCashMin" msprop:Generator_ColumnPropNameInRow="PettyCashMin" msprop:Generator_ColumnPropNameInTable="PettyCashMinColumn" msprop:Generator_UserColumnName="PettyCashMin" type="xs:double" minOccurs="0" />
+              <xs:element name="LastUpdated" msprop:Generator_ColumnVarNameInTable="columnLastUpdated" msprop:Generator_ColumnPropNameInRow="LastUpdated" msprop:Generator_ColumnPropNameInTable="LastUpdatedColumn" msprop:Generator_UserColumnName="LastUpdated" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ActivityContributionsQuery" msprop:Generator_TableClassName="ActivityContributionsQueryDataTable" msprop:Generator_TableVarName="tableActivityContributionsQuery" msprop:Generator_TablePropName="ActivityContributionsQuery" msprop:Generator_RowDeletingName="ActivityContributionsQueryRowDeleting" msprop:Generator_RowChangingName="ActivityContributionsQueryRowChanging" msprop:Generator_RowEvHandlerName="ActivityContributionsQueryRowChangeEventHandler" msprop:Generator_RowDeletedName="ActivityContributionsQueryRowDeleted" msprop:Generator_UserTableName="ActivityContributionsQuery" msprop:Generator_RowChangedName="ActivityContributionsQueryRowChanged" msprop:Generator_RowEvArgName="ActivityContributionsQueryRowChangeEvent" msprop:Generator_RowClassName="ActivityContributionsQueryRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="JournalBSID" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnJournalBSID" msprop:Generator_ColumnPropNameInRow="JournalBSID" msprop:Generator_ColumnPropNameInTable="JournalBSIDColumn" msprop:Generator_UserColumnName="JournalBSID" type="xs:int" minOccurs="0" />
+              <xs:element name="JournalID" msprop:Generator_ColumnVarNameInTable="columnJournalID" msprop:Generator_ColumnPropNameInRow="JournalID" msprop:Generator_ColumnPropNameInTable="JournalIDColumn" msprop:Generator_UserColumnName="JournalID" type="xs:int" minOccurs="0" />
+              <xs:element name="ItemID" msprop:Generator_ColumnVarNameInTable="columnItemID" msprop:Generator_ColumnPropNameInRow="ItemID" msprop:Generator_ColumnPropNameInTable="ItemIDColumn" msprop:Generator_UserColumnName="ItemID" type="xs:int" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="536870910" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Quan" msprop:Generator_ColumnVarNameInTable="columnQuan" msprop:Generator_ColumnPropNameInRow="Quan" msprop:Generator_ColumnPropNameInTable="QuanColumn" msprop:Generator_UserColumnName="Quan" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Rate" msprop:Generator_ColumnVarNameInTable="columnRate" msprop:Generator_ColumnPropNameInRow="Rate" msprop:Generator_ColumnPropNameInTable="RateColumn" msprop:Generator_UserColumnName="Rate" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_UserColumnName="Amount" type="xs:decimal" minOccurs="0" />
+              <xs:element name="TaxID" msprop:Generator_ColumnVarNameInTable="columnTaxID" msprop:Generator_ColumnPropNameInRow="TaxID" msprop:Generator_ColumnPropNameInTable="TaxIDColumn" msprop:Generator_UserColumnName="TaxID" type="xs:int" minOccurs="0" />
+              <xs:element name="TaxAmt" msprop:Generator_ColumnVarNameInTable="columnTaxAmt" msprop:Generator_ColumnPropNameInRow="TaxAmt" msprop:Generator_ColumnPropNameInTable="TaxAmtColumn" msprop:Generator_UserColumnName="TaxAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AccountID" msprop:Generator_ColumnVarNameInTable="columnAccountID" msprop:Generator_ColumnPropNameInRow="AccountID" msprop:Generator_ColumnPropNameInTable="AccountIDColumn" msprop:Generator_UserColumnName="AccountID" type="xs:int" minOccurs="0" />
+              <xs:element name="DrCrID" msprop:Generator_ColumnVarNameInTable="columnDrCrID" msprop:Generator_ColumnPropNameInRow="DrCrID" msprop:Generator_ColumnPropNameInTable="DrCrIDColumn" msprop:Generator_UserColumnName="DrCrID" type="xs:int" minOccurs="0" />
+              <xs:element name="TransTypeID" msprop:Generator_ColumnVarNameInTable="columnTransTypeID" msprop:Generator_ColumnPropNameInRow="TransTypeID" msprop:Generator_ColumnPropNameInTable="TransTypeIDColumn" msprop:Generator_UserColumnName="TransTypeID" type="xs:int" minOccurs="0" />
+              <xs:element name="Reconciled" msprop:Generator_ColumnVarNameInTable="columnReconciled" msprop:Generator_ColumnPropNameInRow="Reconciled" msprop:Generator_ColumnPropNameInTable="ReconciledColumn" msprop:Generator_UserColumnName="Reconciled" type="xs:boolean" minOccurs="0" />
+              <xs:element name="ActivityID" msprop:Generator_ColumnVarNameInTable="columnActivityID" msprop:Generator_ColumnPropNameInRow="ActivityID" msprop:Generator_ColumnPropNameInTable="ActivityIDColumn" msprop:Generator_UserColumnName="ActivityID" type="xs:int" minOccurs="0" />
+              <xs:element name="AmtDue" msprop:Generator_ColumnVarNameInTable="columnAmtDue" msprop:Generator_ColumnPropNameInRow="AmtDue" msprop:Generator_ColumnPropNameInTable="AmtDueColumn" msprop:Generator_UserColumnName="AmtDue" type="xs:double" minOccurs="0" />
+              <xs:element name="Expr1015" msprop:Generator_ColumnVarNameInTable="columnExpr1015" msprop:Generator_ColumnPropNameInRow="Expr1015" msprop:Generator_ColumnPropNameInTable="Expr1015Column" msprop:Generator_UserColumnName="Expr1015" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="StartDate" msprop:Generator_ColumnVarNameInTable="columnStartDate" msprop:Generator_ColumnPropNameInRow="StartDate" msprop:Generator_ColumnPropNameInTable="StartDateColumn" msprop:Generator_UserColumnName="StartDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="EndDate" msprop:Generator_ColumnVarNameInTable="columnEndDate" msprop:Generator_ColumnPropNameInRow="EndDate" msprop:Generator_ColumnPropNameInTable="EndDateColumn" msprop:Generator_UserColumnName="EndDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Fee" msprop:Generator_ColumnVarNameInTable="columnFee" msprop:Generator_ColumnPropNameInRow="Fee" msprop:Generator_ColumnPropNameInTable="FeeColumn" msprop:Generator_UserColumnName="Fee" type="xs:double" minOccurs="0" />
+              <xs:element name="Budget" msprop:Generator_ColumnVarNameInTable="columnBudget" msprop:Generator_ColumnPropNameInRow="Budget" msprop:Generator_ColumnPropNameInTable="BudgetColumn" msprop:Generator_UserColumnName="Budget" type="xs:double" minOccurs="0" />
+              <xs:element name="Closed" msprop:Generator_ColumnVarNameInTable="columnClosed" msprop:Generator_ColumnPropNameInRow="Closed" msprop:Generator_ColumnPropNameInTable="ClosedColumn" msprop:Generator_UserColumnName="Closed" type="xs:boolean" minOccurs="0" />
+              <xs:element name="FirstName" msprop:Generator_ColumnVarNameInTable="columnFirstName" msprop:Generator_ColumnPropNameInRow="FirstName" msprop:Generator_ColumnPropNameInTable="FirstNameColumn" msprop:Generator_UserColumnName="FirstName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MiddleName" msprop:Generator_ColumnVarNameInTable="columnMiddleName" msprop:Generator_ColumnPropNameInRow="MiddleName" msprop:Generator_ColumnPropNameInTable="MiddleNameColumn" msprop:Generator_UserColumnName="MiddleName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Surname" msprop:Generator_ColumnVarNameInTable="columnSurname" msprop:Generator_ColumnPropNameInRow="Surname" msprop:Generator_ColumnPropNameInTable="SurnameColumn" msprop:Generator_UserColumnName="Surname" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CompanyName" msprop:Generator_ColumnVarNameInTable="columnCompanyName" msprop:Generator_ColumnPropNameInRow="CompanyName" msprop:Generator_ColumnPropNameInTable="CompanyNameColumn" msprop:Generator_UserColumnName="CompanyName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MemberNo" msprop:Generator_ColumnVarNameInTable="columnMemberNo" msprop:Generator_ColumnPropNameInRow="MemberNo" msprop:Generator_ColumnPropNameInTable="MemberNoColumn" msprop:Generator_UserColumnName="MemberNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RefNo" msprop:Generator_ColumnVarNameInTable="columnRefNo" msprop:Generator_ColumnPropNameInRow="RefNo" msprop:Generator_ColumnPropNameInTable="RefNoColumn" msprop:Generator_UserColumnName="RefNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="isMember" msprop:Generator_ColumnVarNameInTable="columnisMember" msprop:Generator_ColumnPropNameInRow="isMember" msprop:Generator_ColumnPropNameInTable="isMemberColumn" msprop:Generator_UserColumnName="isMember" type="xs:boolean" minOccurs="0" />
+              <xs:element name="isCustomer" msprop:Generator_ColumnVarNameInTable="columnisCustomer" msprop:Generator_ColumnPropNameInRow="isCustomer" msprop:Generator_ColumnPropNameInTable="isCustomerColumn" msprop:Generator_UserColumnName="isCustomer" type="xs:boolean" minOccurs="0" />
+              <xs:element name="NameID" msprop:Generator_ColumnVarNameInTable="columnNameID" msprop:Generator_ColumnPropNameInRow="NameID" msprop:Generator_ColumnPropNameInTable="NameIDColumn" msprop:Generator_UserColumnName="NameID" type="xs:int" minOccurs="0" />
+              <xs:element name="ItemName" msprop:Generator_ColumnVarNameInTable="columnItemName" msprop:Generator_ColumnPropNameInRow="ItemName" msprop:Generator_ColumnPropNameInTable="ItemNameColumn" msprop:Generator_UserColumnName="ItemName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Church" msprop:Generator_ColumnVarNameInTable="columnChurch" msprop:Generator_ColumnPropNameInRow="Church" msprop:Generator_ColumnPropNameInTable="ChurchColumn" msprop:Generator_UserColumnName="Church" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Ministry" msprop:Generator_ColumnVarNameInTable="columnMinistry" msprop:Generator_ColumnPropNameInRow="Ministry" msprop:Generator_ColumnPropNameInTable="MinistryColumn" msprop:Generator_UserColumnName="Ministry" type="xs:boolean" minOccurs="0" />
+              <xs:element name="MinistryID" msprop:Generator_ColumnVarNameInTable="columnMinistryID" msprop:Generator_ColumnPropNameInRow="MinistryID" msprop:Generator_ColumnPropNameInTable="MinistryIDColumn" msprop:Generator_UserColumnName="MinistryID" type="xs:int" minOccurs="0" />
+              <xs:element name="isPledge" msprop:Generator_ColumnVarNameInTable="columnisPledge" msprop:Generator_ColumnPropNameInRow="isPledge" msprop:Generator_ColumnPropNameInTable="isPledgeColumn" msprop:Generator_UserColumnName="isPledge" type="xs:boolean" minOccurs="0" />
+              <xs:element name="isCommitment" msprop:Generator_ColumnVarNameInTable="columnisCommitment" msprop:Generator_ColumnPropNameInRow="isCommitment" msprop:Generator_ColumnPropNameInTable="isCommitmentColumn" msprop:Generator_UserColumnName="isCommitment" type="xs:boolean" minOccurs="0" />
+              <xs:element name="inKind" msprop:Generator_ColumnVarNameInTable="columninKind" msprop:Generator_ColumnPropNameInRow="inKind" msprop:Generator_ColumnPropNameInTable="inKindColumn" msprop:Generator_UserColumnName="inKind" type="xs:boolean" minOccurs="0" />
+              <xs:element name="TotalAmt" msprop:Generator_ColumnVarNameInTable="columnTotalAmt" msprop:Generator_ColumnPropNameInRow="TotalAmt" msprop:Generator_ColumnPropNameInTable="TotalAmtColumn" msprop:Generator_UserColumnName="TotalAmt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Activity" msprop:Generator_ColumnVarNameInTable="columnActivity" msprop:Generator_ColumnPropNameInRow="Activity" msprop:Generator_ColumnPropNameInTable="ActivityColumn" msprop:Generator_UserColumnName="Activity" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CustomerID" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_ColumnVarNameInTable="columnCustomerID" msprop:Generator_ColumnPropNameInRow="CustomerID" msprop:Generator_ColumnPropNameInTable="CustomerIDColumn" msprop:Generator_UserColumnName="CustomerID" type="xs:int" minOccurs="0" />
+              <xs:element name="Email" msprop:Generator_ColumnVarNameInTable="columnEmail" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_UserColumnName="Email" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tel" msprop:Generator_ColumnVarNameInTable="columnTel" msprop:Generator_ColumnPropNameInRow="Tel" msprop:Generator_ColumnPropNameInTable="TelColumn" msprop:Generator_UserColumnName="Tel" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Dated" msprop:Generator_ColumnVarNameInTable="columnDated" msprop:Generator_ColumnPropNameInRow="Dated" msprop:Generator_ColumnPropNameInTable="DatedColumn" msprop:Generator_UserColumnName="Dated" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Active" msprop:Generator_ColumnVarNameInTable="columnActive" msprop:Generator_ColumnPropNameInRow="Active" msprop:Generator_ColumnPropNameInTable="ActiveColumn" msprop:Generator_UserColumnName="Active" type="xs:boolean" minOccurs="0" />
+              <xs:element name="CustomerDetails" msprop:Generator_ColumnVarNameInTable="columnCustomerDetails" msprop:Generator_ColumnPropNameInRow="CustomerDetails" msprop:Generator_ColumnPropNameInTable="CustomerDetailsColumn" msprop:Generator_UserColumnName="CustomerDetails" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="JournalNo" msprop:Generator_ColumnVarNameInTable="columnJournalNo" msprop:Generator_ColumnPropNameInRow="JournalNo" msprop:Generator_ColumnPropNameInTable="JournalNoColumn" msprop:Generator_UserColumnName="JournalNo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ClassID" msprop:Generator_ColumnVarNameInTable="columnClassID" msprop:Generator_ColumnPropNameInRow="ClassID" msprop:Generator_ColumnPropNameInTable="ClassIDColumn" msprop:Generator_UserColumnName="ClassID" type="xs:int" minOccurs="0" />
+              <xs:element name="MemberName" msprop:Generator_ColumnVarNameInTable="columnMemberName" msprop:Generator_ColumnPropNameInRow="MemberName" msprop:Generator_ColumnPropNameInTable="MemberNameColumn" msprop:Generator_UserColumnName="MemberName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AccountTypeID" msprop:Generator_ColumnVarNameInTable="columnAccountTypeID" msprop:Generator_ColumnPropNameInRow="AccountTypeID" msprop:Generator_ColumnPropNameInTable="AccountTypeIDColumn" msprop:Generator_UserColumnName="AccountTypeID" type="xs:int" minOccurs="0" />
+              <xs:element name="Account" msprop:Generator_ColumnVarNameInTable="columnAccount" msprop:Generator_ColumnPropNameInRow="Account" msprop:Generator_ColumnPropNameInTable="AccountColumn" msprop:Generator_UserColumnName="Account" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AccountItemID" msprop:Generator_ColumnVarNameInTable="columnAccountItemID" msprop:Generator_ColumnPropNameInRow="AccountItemID" msprop:Generator_ColumnPropNameInTable="AccountItemIDColumn" msprop:Generator_UserColumnName="AccountItemID" type="xs:int" minOccurs="0" />
+              <xs:element name="isTransferred" msprop:Generator_ColumnVarNameInTable="columnisTransferred" msprop:Generator_ColumnPropNameInRow="isTransferred" msprop:Generator_ColumnPropNameInTable="isTransferredColumn" msprop:Generator_UserColumnName="isTransferred" type="xs:boolean" minOccurs="0" />
+              <xs:element name="isRemitted" msprop:Generator_ColumnVarNameInTable="columnisRemitted" msprop:Generator_ColumnPropNameInRow="isRemitted" msprop:Generator_ColumnPropNameInTable="isRemittedColumn" msprop:Generator_UserColumnName="isRemitted" type="xs:boolean" minOccurs="0" />
+              <xs:element name="isSent" msprop:Generator_ColumnVarNameInTable="columnisSent" msprop:Generator_ColumnPropNameInRow="isSent" msprop:Generator_ColumnPropNameInTable="isSentColumn" msprop:Generator_UserColumnName="isSent" type="xs:boolean" minOccurs="0" />
+              <xs:element name="ItemCode" msprop:Generator_ColumnVarNameInTable="columnItemCode" msprop:Generator_ColumnPropNameInRow="ItemCode" msprop:Generator_ColumnPropNameInTable="ItemCodeColumn" msprop:Generator_UserColumnName="ItemCode" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="255" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FundTypeID" msprop:Generator_ColumnVarNameInTable="columnFundTypeID" msprop:Generator_ColumnPropNameInRow="FundTypeID" msprop:Generator_ColumnPropNameInTable="FundTypeIDColumn" msprop:Generator_UserColumnName="FundTypeID" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:CompanyInfo" />
+      <xs:field xpath="mstns:CompanyID" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

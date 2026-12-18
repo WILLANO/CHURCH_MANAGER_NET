@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="dgvCustomerID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvSerialNo.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCustomerName.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTel.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvEmail.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTown.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCurrency.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCreditLimit.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCreditDays.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgv30days.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgv60Days.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgv90Days.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgv90PlusDays.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvPastLimit.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvPastCreditDays.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTotalDue.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvNotes.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>479, 56</value>
+  </metadata>
+  <metadata name="dgvCustomerIDState.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvJournalID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTransTypeID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvDated.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTransType.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvJournalNo.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvMemo.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvAmt.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTaxAmt.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTotalAmount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvBalance.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCustMsg.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvStaff.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="DataGridViewTextBoxColumn7.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvItem.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvQuantity.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvRate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvAmount.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTax.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvTotal.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvDate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvPayable.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvPayee.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvCleared.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvNotesCustomerID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvNoteID.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="dgvNoteDate.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="colContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>625, 56</value>
+  </metadata>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAAMMOAADDDgAAAAAAAAAA
+        AAD/////////////////////////////////////////////////////////////////////////////
+        /////////////////////////f/+//7+////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        //////r/8PPz/+jk8f/x8vP////7////////////////////+/////7/////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        ///AwfP/BgCw/wUAu/8AALf/AAC4/wAAtf8AAK7/LRy6/4F20v/39vP///////////////3/////////
+        ////////////////////////////////////////////////////////////////////////////////
+        //+1wpz/TnQA//799f9ALer/AAC+/yAR1P8AAMX/HhDZ/z0q7f8AAMP/AADD/wAAtv9cU8H////8////
+        /////////////////f/////////////////////////////////////////////////////////9////
+        /////////////7bDmv8HQwD/a5EA//////9cS+r/AAC9/1E58v///9z///+k/4d64/8AAMP/AwDL/wAA
+        vv8AALD/w8fe////////////////////////////////////////////////////////////////////
+        /////////////8jTrP8AOQD/x9Ou/8TTrP8XUwD/dJkH//////9WO/v/+//x/1+RAP8vZQD//////+Xe
+        //9cTtX/BADJ/wkA1P8AAKz/sabd//////////3/////////////////////////////////////////
+        /v////////7////////r6ur/4OPV/1V8Bf8mWQD/3ODL/7vKpf8AOAD/usuJ//////9OgAD/IlcA/9PZ
+        u//U37X/bp0A//j/2v8dBdr/BQDE/xcF0f8AAKv/zc7j////////////////////////////////////
+        /////////////////v///////////xpNAP9RegP/+PTz/1h7Cf8sXAD/zta6//P17P/o6eL/VnoE/yVZ
+        AP/U2L3/4eHQ/yNZAP8zYgD////6//////9sXtn/CgDG/xMCy/8BALb////7////////////////////
+        ///////////////////////////////////g49f/qLmG/x9WAP96lj3/+fT4/y5dAP9piyj//////0x2
+        AP8oXQD/ytGz/+Lk1v8oWQD/T3QD//////9/mUj/V4kA////+P8XANT/JRrH/wAAwP9lXML/////////
+        //////////////////////////////7+/f//////scCQ/wA2AP/BzKT/vMaj/xtSAP9rjSf///////n1
+        +v9igh//NGYA/7bAmf/n59z/Ll0A/0x4AP///P//kKRj/xRSAP+SuBb/7e3//wkAzv8jGsn/IRDK/wAA
+        sv/2+PX///////3+/////////////////////////////8nOvf//////VHoF/ydcAP/Y3cX/n7B8/0px
+        AP//////WnsQ/0t5AP9iiBL/sr2R/0JsAP9MdAD/9/H0/5CmXv8iVgD/j7If//////8rFNr/EQfC/ywc
+        zv8sH8v/AAC8/4h+0v///////fz9////////////////////////////OGMA/4ykXf//////SXAA/w1G
+        AP/x8+j//////2GEHf9KdgD/Zogc/2KFF/9OewD/XYIN/+Hg0/+NpFT/JVsA/32dI///////KRLf/wkA
+        yP8pHc7/Kh3J/y4fyv8IAMb/MR7A///////////////////////+/v7///////////9HbwD/Kl8A/7K9
+        kv//////fJZD//fy9/9xkC7/Q3AA/2eKGv9liBn/ZYoX/1yBDf+FnE7/fplG/yheAP9wkDb////3/zkn
+        y/8AANv/LiDL/yodyf8rHcv/LR7K/xsPx/8EAL/////4///////+/v////////7+/f//////9fT0/zxm
+        AP9giAn/OmgA/6q6g///////iJ5S/0NvAP9nixj/XIIJ/1yGA/9mhiH/Y4gS/16CDv82aQD/dpU7////
+        //93nwX/NVUj/yEC/P8oGs//LB7L/yweyv8sHsn/JRfM/wAAt//k5Or///////39/v///////f39////
+        ///m59//OWcA/2CFE/9jiRH/SXIA/z9rAP9OeAD/ZooX/1yCC/+HnFb/cY0y/0hyAP9kihT/Q3EA/3uW
+        R///////ZoYm/016AP94nwD/Jx3G/yUQ4f8sHsn/LB7K/yweyf8qG83/AAC3/8vL6v///////fz/////
+        ///9/f3//////+nr4f85ZgD/YoYU/2SJFf9miRz/ZYkY/12DDv9LcgD/V38C/2KHEv/R08D/nK5u/y5g
+        AP97lED//////2aEI/9GcgD/aIoU/3WjAP88SIj/HwT0/y0eyv8rHcz/LB7J/ykazf8AALf/ycrq////
+        ///9/P7///////7+/f//////+/n7/z5nAP9ehQv/ZYkY/2aKG/9XgAP/d5Q3//Du6P9FagD/S3cA/1V5
+        CP/e39H//ff////7/P9nhCb/SncA/2WIG/9mhRj/dKMA/1NpUv8hAP7/Kx/J/y0dyv8rHsn/JxjO/wAA
+        uP/d2ez///////38/v/////////+////////////TXAA/1aAAP9liBr/ZYkb/12FCP9TdwT//////+vs
+        4/8yXQD/TXoA/0lzAP9/mUT/WH0J/054AP9kiRf/ZYgZ/2aLFP9qmAD/TGUo/woA5/8fDs//Lx3M/y8f
+        yP8bEM3/AAC2///79v///////v3///////////////////////9wizH/SHYA/2aJHP9kiRj/Zooa/z9q
+        AP+ltXz//////9HWwP81YQD/TnsA/1Z/AP9ghRH/Zokc/1yBC/9GcgD/NWQA/0p8AP9QcCn/IALc/woA
+        vv8AALr/FgXJ/xIDx/8cCLv////////////////////////////+/v7//////7fDk/83ZgD/ZYcc/2SJ
+        F/9khxr/XoUJ/ztpAP/u6e7//////+Lk1f9GagD/M2MA/z1sAP82ZQD/PmQA/3qVPv/Q2bj/////////
+        /////////////9rX6f8wJ8H/AAC6/1tSyv/////////+/////////////////////////////////0Rq
+        AP9XgAH/ZIgY/2SJFv9liBn/UXoA/0xwAP////////////////+otYn/lqlo/7/Kn////vz/////////
+        //////////////////9kWM//MzC///778P8eBrX/qare///////+/fv/////////////////////////
+        ////////pLaD/zNmAP9miBr/Y4gV/2SJFv9liRn/SXUA/1R4Bf//////////////////////////////
+        ///////////9/////////////////y0av/8AAKj/////////////////////////////////////////
+        ////////////////////////WXgW/0dvAP9mihj/ZIgX/2SJF/9liRj/SXMA/0pwAP/q6+P/////////
+        ///8/fz////////////////////8/7a02//a3+j/PS7D/wAAx/+tqt//19bq/9vc6v/////////+////
+        //////////////////////////3////////9+f3/PGYA/0p4AP9miRz/ZIYZ/2OIFv9lixP/UXkA/zhj
+        AP+quIf//////////////////Pz8///////k6u//AACg/wAAuf8RAcP/Hg7J/wAAvf8AAKj/QjrD////
+        ///8+/7////////////////////////////////////////////x8e//QmwA/z9sAP9jig//ZYoW/2OI
+        F/9kiRj/XYUG/zhkAP9eehz/3OLN//////////////////b1/P8dCrf/OC3G/x4Rw/8NAMr/PC7E/xcI
+        uP97dcz///////z9/v/////////////////////////////////////////9////////////cYs1/zJg
+        AP9KcwD/YIYO/2aLGP9miB3/Zooa/056AP83ZwD/bIsu/8nTtP//////////////////////TDrF/wAA
+        sP/++/T//////////f////7/////////////////////////////////////////////////////////
+        ////////0NXA/2OCIv83ZAD/NWUA/0BsAP9GbwD/R3AA/ztsAP8bUwD/CEEA/z9lAP/b3s//////////
+        //8JALv/AACl/87R6P////////////////////7/////////////////////////////////////////
+        //////////////////////////////Hw7P+2xJv/kKdd/4OaR/+Dmkj/j6hc/7TCl//p7Nv/////////
+        /////////////52U2P9uZM7/8Ov3///////+/v7/////////////////////////////////////////
+        //////////////////////////7///7++///////////////////////////////////////////////
+        ///////////////////////////////////////////+////////////////////////////////////
+        //////////////////////////////////////7///7////////+/f3//fz9////////////////////
+        ///9/f3//f39///////////////+///////9/P3//Pv9/////v////7/////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////////////////////////////////////////////////////////////
+        ////////////////////////AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+</value>
+  </data>
+</root>

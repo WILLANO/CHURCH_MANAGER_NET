@@ -1,0 +1,1096 @@
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe.config
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.ResolveComReference.cache
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\Comments.doc
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\msDownloader.exe
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\msSetServer.exe
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\AppData\Accounts.accdb
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\NoImage.png
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\Resources\msIcon.ico
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\Resources\ms icon.ico
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\ChurchManagement.pdb
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\ChurchManagement.xml
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\msTreeControl.dll
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\msTreeRenderer.dll
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\msChurchERP.vbprojResolveAssemblyReference.cache
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SendOpenSMS.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SMSEmailTemplateDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationType.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliatonWizard.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSplash.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssetDetails.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AuditorComments.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityFundsDisbursement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DisplayIage.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.myTest.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PettyCash.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesCollections.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesData.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionApproval.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Calculator.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAccountStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.FinancialReportForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributionReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributions.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyCashflowStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmGeneralLedger.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCash.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCashStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSmsProgress.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ComboForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemStock.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalListOLD.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequest.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequestList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashPurchaseStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashSale.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerAdvancePymt.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmReconciliationStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierAdvancePymt.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityContributions.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityFundsAllocation.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMemberNotes.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommisionsDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionStatusDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsStatusList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductCommissionList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPromotionsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersCommList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersonList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesRegionList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesStatusList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyDetail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpRegister.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentAllocation.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBranchesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepEquipmentList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpAssignmentsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpLeaveAppList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmployeesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVacancyList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MainMDI.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ApplicationSetup.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfoDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfosign.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanySwitchBoard.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierItemReceipt.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierRefund.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTaxStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CurrencyDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Form1.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.GroupItemList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchedulerDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ScheduleList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchSelect.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SplashScreen1.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsReportsForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerManager.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierManager.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDataset.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Resources.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAuditTrail.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBalanceSheet.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerInvoice.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerPayment.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerRefund.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPnLsingle.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierPayment.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierStatement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTrialBalance.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVarianceAnalysis.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.BankListDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CountryDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Currency.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowanceDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpBankDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCategoryDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDeductionDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeProjectGrid.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpProjectDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSACCODialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSalaryDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpScaleDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpTerminateDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.FrequencyDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.MonthList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.NextOfKinDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.NHIFCatDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.remindRetireDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindRetireList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.YearDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollComponent.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDSClass.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowDedList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDaysDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsum.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsumList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollOptions.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollSelectPeriod.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlip.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlipItemsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReportForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalaryPaymentWizard.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CheckInternet.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAllowanceList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAnnualReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCarList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDeductionsList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEducInsuranceReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesPaidReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHelbList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHELBReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHomeOwnerOccupierReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPlanReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHousingList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLeaveList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLifeInsuranceReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLoanList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLumpsumList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalInsuranceReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyTax.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNHIFReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNSSFReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmOwnerOccupierList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10AReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10BReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10CReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10Report.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A1AReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A2AReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9AHOSPReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9BReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPAYEReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPensionPaidReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmQuartelyReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmRentPaidReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSaccoList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSACCOReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipMultiple.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipReport.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTerminateList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPayrollPeriod.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPeriod.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AboutBox1.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClientSelect.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherConvertSelect.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.EnlargeForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchItem.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectBank.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectCustomer.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectDate.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectEmployee.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectExportMode.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultCustomer.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultSupplier.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectSupplier.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvanceItemSearch.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChurchDashboard.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ErrorForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBackOffice.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTender.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.PropertyUsers.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.msPrintMessageBox.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchName.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectAccount.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Activate.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CleanUp.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Finish.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Introduction.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Login.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.Registration.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReminderSetting.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindersList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.SetServerForm.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserAccount.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserBanking.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserFinancials.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserManagement.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserModules.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersDialog.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersList.resources
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.GenerateResource.Cache
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\RdlCompile.cache
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\RdlCompile.compiled
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.exe
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.xml
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.pdb
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe
+D:\1. PROJECTS\1. PROJECTS\5. Church Manager\msERP\obj\Debug\ChurchManagement.CRM.resources
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe.config
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.ResolveComReference.cache
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.exe
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.xml
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.pdb
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Comments.doc
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\msDownloader.exe
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\msSetServer.exe
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\AppData\Accounts.accdb
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\NoImage.png
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Resources\msIcon.ico
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Resources\ms icon.ico
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.pdb
+D:\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.xml
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbprojResolveAssemblyReference.cache
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SendOpenSMS.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SMSEmailTemplateDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationType.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliatonWizard.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSplash.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssetDetails.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AuditorComments.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityFundsDisbursement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DisplayIage.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.myTest.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PettyCash.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesCollections.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesData.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionApproval.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Calculator.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAccountStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.FinancialReportForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributionReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributions.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyCashflowStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmGeneralLedger.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCash.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCashStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSmsProgress.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CRM.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ComboForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemStock.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalListOLD.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequest.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequestList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashPurchaseStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashSale.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerAdvancePymt.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmReconciliationStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierAdvancePymt.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityContributions.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityFundsAllocation.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMemberNotes.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommisionsDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionStatusDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsStatusList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductCommissionList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPromotionsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersCommList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersonList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesRegionList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesStatusList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyDetail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpRegister.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentAllocation.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBranchesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepEquipmentList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpAssignmentsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpLeaveAppList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmployeesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVacancyList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MainMDI.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ApplicationSetup.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfoDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfosign.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanySwitchBoard.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierItemReceipt.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierRefund.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTaxStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CurrencyDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Form1.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.GroupItemList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchedulerDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ScheduleList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchSelect.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SplashScreen1.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsReportsForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerManager.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierManager.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDataset.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Resources.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAuditTrail.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBalanceSheet.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerInvoice.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerPayment.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerRefund.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPnLsingle.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierPayment.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierStatement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTrialBalance.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVarianceAnalysis.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BankListDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CountryDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Currency.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowanceDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpBankDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCategoryDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDeductionDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeProjectGrid.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpProjectDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSACCODialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSalaryDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpScaleDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpTerminateDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.FrequencyDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MonthList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.NextOfKinDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.NHIFCatDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.remindRetireDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindRetireList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.YearDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollComponent.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDSClass.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowDedList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDaysDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsum.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsumList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollOptions.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollSelectPeriod.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlip.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlipItemsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReportForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalaryPaymentWizard.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CheckInternet.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAllowanceList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAnnualReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCarList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDeductionsList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEducInsuranceReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesPaidReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHelbList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHELBReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHomeOwnerOccupierReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPlanReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHousingList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLeaveList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLifeInsuranceReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLoanList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLumpsumList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalInsuranceReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyTax.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNHIFReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNSSFReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmOwnerOccupierList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10AReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10BReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10CReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10Report.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A1AReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A2AReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9AHOSPReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9BReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPAYEReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPensionPaidReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmQuartelyReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmRentPaidReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSaccoList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSACCOReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipMultiple.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipReport.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTerminateList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPayrollPeriod.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPeriod.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AboutBox1.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClientSelect.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherConvertSelect.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EnlargeForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchItem.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectBank.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectCustomer.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectDate.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectEmployee.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectExportMode.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultCustomer.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultSupplier.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectSupplier.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvanceItemSearch.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChurchDashboard.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ErrorForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBackOffice.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTender.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PropertyUsers.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.msPrintMessageBox.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchName.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectAccount.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Activate.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CleanUp.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Finish.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Introduction.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Login.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Registration.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReminderSetting.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindersList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SetServerForm.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserAccount.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserBanking.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserFinancials.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserManagement.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserModules.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersDialog.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersList.resources
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.GenerateResource.Cache
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\RdlCompile.cache
+D:\WilliamsDocs\5. Church Manager\msERP\obj\Debug\RdlCompile.compiled
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe.config
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\Interop.Microsoft.Office.Core.dll
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.ResolveComReference.cache
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.exe
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.xml
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.pdb
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Comments.doc
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\msDownloader.exe
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\msSetServer.exe
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\AppData\Accounts.accdb
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\NoImage.png
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Resources\msIcon.ico
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\Resources\ms icon.ico
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.exe
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.pdb
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\bin\Debug\ChurchManagement.xml
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbprojResolveAssemblyReference.cache
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SendOpenSMS.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SMSEmailTemplateDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliationType.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReconciliatonWizard.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSplash.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssetDetails.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemDepreciationList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AuditorComments.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityFundsDisbursement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DisplayIage.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.myTest.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RequestsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PettyCash.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesCollections.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TithesData.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionApproval.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Calculator.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAccountStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.FinancialReportForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributionReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmContributions.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyCashflowStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDailyStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmGeneralLedger.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCash.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPettyCashStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSmsProgress.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CRM.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ActivityList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BaptismStatusList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChargePerList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ComboForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ConversionStatusList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberNotesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemStock.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.JournalListOLD.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequest.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.StoresItemsPORequestList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberTypeList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MinistryList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PastoralDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashPurchaseStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCashSale.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerAdvancePymt.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmReconciliationStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierAdvancePymt.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityContributions.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmActivityFundsAllocation.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMemberNotes.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommisionsDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionStatusDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CommissionsStatusList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProductDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PromotionsDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesPersonDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesRegionDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalesStatusDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductCommissionList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmProductList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPromotionsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersCommList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesPersonList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesRegionList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSalesStatusList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsControlList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AssignmentTypesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyDetail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BranchesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DesignationsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpRegister.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentAllocation.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsControlList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EquipmentsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveAppList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.LeaveTypesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayGradesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TerminationList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyAppList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.VacancyList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBranchesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepEquipmentList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpAssignmentsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmpLeaveAppList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEmployeesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVacancyList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TransactionList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MainMDI.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ApplicationSetup.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfoDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyInfosign.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanySwitchBoard.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierItemReceipt.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierRefund.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTaxStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CurrencyDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MemberDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DepartmentList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Form1.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ItemsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.GroupItemList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaymentMethodList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchedulerDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ScheduleList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SchSelect.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SplashScreen1.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TaxList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClassOfTransList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CompanyForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AccountsReportsForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CustomerManager.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SupplierManager.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDataset.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Resources.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAuditTrail.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBalanceSheet.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerInvoice.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerPayment.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerRefund.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCustomerStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPnLsingle.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierPayment.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSupplierStatement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTrialBalance.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmVarianceAnalysis.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDetailsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AnnList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.BankListDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CountryDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Currency.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.DeptList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowanceDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpBankDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCarList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpCategoryDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDeductionDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpDependantList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpEducInsureList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFeesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpFurnitureList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHELBList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHOSPList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpHousingList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLifeInsureList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLoanList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeProjectGrid.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpMedicalList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpOwnerOccupiedList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPayeeList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpPensionList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpProjectDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSACCODialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpSalaryDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpScaleDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpTerminateDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.FrequencyDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.MonthList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.NextOfKinDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.NHIFCatDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ProjectsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.remindRetireDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindRetireList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TitleList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.YearDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollComponent.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.TypedDSClass.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpAllowDedList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDaysDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLeaveDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmployeeList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsum.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EmpLumpsumList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollOptions.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PayrollSelectPeriod.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlip.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PaySlipItemsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReportForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SalaryPaymentWizard.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CheckInternet.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAllowanceList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmAnnualReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBankReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmCarList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDeductionsList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmDepartmentList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmEducInsuranceReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFeesPaidReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmFurnitureReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHelbList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHELBReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHomeOwnerOccupierReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPlanReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHOSPList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmHousingList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLeaveList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLifeInsuranceReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLoanList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmLumpsumList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalInsuranceReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMedicalList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmMonthlyTax.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNHIFReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmNSSFReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmOwnerOccupierList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10AReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10BReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10CReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP10Report.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A1AReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9A2AReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9AHOSPReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmP9BReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPAYEReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPayslipList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmPensionPaidReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmQuartelyReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmRentPaidReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSaccoList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSACCOReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipMultiple.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmSlipReport.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTerminateList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPayrollPeriod.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectPeriod.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AboutBox1.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ClientSelect.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.OtherConvertSelect.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.EnlargeForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchItem.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectBank.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectCustomer.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectDate.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectEmployee.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectExportMode.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultCustomer.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectMultSupplier.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectSupplier.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.AdvanceItemSearch.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ChurchDashboard.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ErrorForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmBackOffice.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.frmTender.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.PropertyUsers.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.msPrintMessageBox.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SearchName.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SelectAccount.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Activate.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.CleanUp.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Finish.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Introduction.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Login.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.Registration.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.ReminderSetting.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RemindersList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.RoleList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.SetServerForm.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserAccount.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserBanking.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserFinancials.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserManagement.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UserModules.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersDialog.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\ChurchManagement.UsersList.resources
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\msChurchERP.vbproj.GenerateResource.Cache
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\RdlCompile.cache
+D:\2. Projects&Work\WilliamsDocs\5. Church Manager\msERP\obj\Debug\RdlCompile.compiled

@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "msChurchERP", "msERP\msChurchERP.vbproj", "{F4D03FD5-5B19-4F93-9113-ACE2ED67B2F4}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Debt Purchase Manager", "Debt Purchase Manager\Debt Purchase Manager.vdproj", "{687DBB07-B014-48C6-830B-C147A5448707}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4D03FD5-5B19-4F93-9113-ACE2ED67B2F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4D03FD5-5B19-4F93-9113-ACE2ED67B2F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4D03FD5-5B19-4F93-9113-ACE2ED67B2F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4D03FD5-5B19-4F93-9113-ACE2ED67B2F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{687DBB07-B014-48C6-830B-C147A5448707}.Debug|Any CPU.ActiveCfg = Debug
+		{687DBB07-B014-48C6-830B-C147A5448707}.Debug|Any CPU.Build.0 = Debug
+		{687DBB07-B014-48C6-830B-C147A5448707}.Release|Any CPU.ActiveCfg = Release
+		{687DBB07-B014-48C6-830B-C147A5448707}.Release|Any CPU.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
